@@ -1,0 +1,655 @@
+query_id,course_id,grade,provenance,review_status,rationale
+Q01,CS1700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q01,CS2000,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q01,CS3484,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q01,CS3620,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q01,CS3650,0,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q01,CS4130,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q01,CS4220,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q01,CS4500,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q01,CS4530,1,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q01,CS4550,2,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q01,CS4700,0,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q01,CS4810,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q01,CS4850,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q01,CS5250,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q01,CS5500,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q01,CS5610,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q01,CS5850,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q01,CS6200,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q01,CS6650,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q01,CY4740,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q01,CY5200,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q01,DS4200,1,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q01,DS5010,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q02,CS1700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q02,CS2100,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q02,CS3200,2,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q02,CS4120,0,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q02,CS4520,1,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q02,CS4550,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q02,CS4730,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q02,CS5130,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q02,CS5200,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q02,CS5250,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q02,CS5520,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q02,CS5610,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q02,CS6410,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q02,CS6620,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q02,CS7140,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q02,CS7240,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q02,CS7930,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q02,DS4200,0,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q02,DS4300,1,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q02,DS5010,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q03,CS1700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q03,CS2000,1,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q03,CS3000,0,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q03,CS4100,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q03,CS4300,0,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q03,CS5010,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q03,CS5250,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q03,CS7250,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q03,CS7260,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q03,CY4100,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q03,CY5250,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q03,DS3050,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q03,DS3500,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q03,DS4200,2,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q03,DS4400,1,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q03,DS5010,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q03,DS5110,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q03,DS5220,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q04,CS1700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q04,CS2100,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q04,CS2700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q04,CS3000,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q04,CS3100,0,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q04,CS3700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q04,CS4100,1,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q04,CS4530,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q04,CS5004,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q04,CS5100,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q04,CS5330,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q04,CS5345,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q04,CS5500,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q04,CS6140,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q04,CS6220,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q04,CS6240,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q04,CS7140,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q04,CS7150,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q04,CS7332,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q04,CY2550,0,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q04,DS4200,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q04,DS4400,2,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q04,DS4420,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q04,DS4440,1,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q04,DS5010,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q04,DS5220,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q04,DS5230,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q05,CS1700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q05,CS3250,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q05,CS4050,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q05,CS4120,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q05,CS4130,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q05,CS4160,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q05,CS4700,1,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q05,CS5347,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q05,CS5700,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q05,CS6120,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q05,CS6180,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q05,CS6760,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q05,CY2550,2,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q05,CY3740,2,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q05,CY4100,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q05,CY4170,0,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q05,CY4740,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q05,CY4760,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q05,CY5001,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q05,CY5003,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q05,CY5010,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q05,CY5065,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q05,CY5130,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q05,CY5150,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q05,CY5200,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q05,CY5240,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q05,CY5250,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q05,CY5770,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q05,CY6120,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q05,CY6740,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q05,CY6760,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q06,CS1700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q06,CS1720,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q06,CS3200,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q06,CS3520,1,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q06,CS3620,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q06,CS3650,2,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q06,CS4520,0,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q06,CS4730,1,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q06,CS4850,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q06,CS5008,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q06,CS5200,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q06,CS5600,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q06,CS5850,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q06,CS6640,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q06,CS7610,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q06,CY5130,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q06,CY5210,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q07,CS1700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q07,CS3000,0,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q07,CS3650,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q07,CS3700,2,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q07,CS3800,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q07,CS4300,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q07,CS4700,2,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q07,CS4730,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q07,CS5170,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q07,CS5700,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q07,CS6170,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q07,CS6650,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q07,CS7610,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q07,CS7805,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q07,CS7810,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q07,CY2550,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q07,CY4740,1,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q07,CY5010,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q07,CY5150,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q07,CY6740,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q07,DS5220,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q08,CS1700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q08,CS1720,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q08,CS2000,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q08,CS3250,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q08,CS3386,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q08,CS3484,1,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q08,CS3620,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q08,CS4130,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q08,CS4500,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q08,CS4520,2,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q08,CS4530,1,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q08,CS4610,0,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q08,CS4730,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q08,CS4810,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q08,CS4850,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q08,CS5250,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q08,CS5345,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q08,CS5500,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q08,CS5520,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q08,CS5850,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q08,CS6650,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q08,CY4760,0,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q08,CY5210,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q08,CY6740,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q08,DS4400,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q08,DS5500,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q09,CS1700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q09,CS2100,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q09,CS3100,1,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q09,CS3620,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q09,CS4130,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q09,CS4150,0,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q09,CS4500,2,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q09,CS4530,2,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q09,CS4550,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q09,CS4850,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q09,CS5004,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q09,CS5010,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q09,CS5150,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q09,CS5500,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q09,CS5610,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q09,CS5850,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q09,CS6510,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q09,CS6640,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q09,CS6650,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q09,CY5210,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q09,DS3500,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q09,DS4400,0,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q10,CS1700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q10,CS2000,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q10,CS2386,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q10,CS3000,0,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q10,CS3200,1,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q10,CS3800,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q10,CS4730,1,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q10,CS5200,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q10,CS5610,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q10,CS6240,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q10,CS6620,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q10,CS6650,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q10,CS7240,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q10,CS7260,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q10,CS7340,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q10,CS7610,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q10,CY5065,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q10,CY5210,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q10,DS1300,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q10,DS3500,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q10,DS4300,2,submitted_preliminary,team_review_pending,Preserved grade from the submitted preliminary report.
+Q10,DS4400,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q10,DS5220,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q11,CS1700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q11,CS2000,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q11,CS2700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q11,CS3000,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q11,CS3200,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q11,CS3520,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q11,CS4100,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q11,CS4120,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q11,CS4220,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q11,CS4400,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q11,CS4500,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q11,CS5100,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q11,CS5200,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q11,CS5800,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q11,CS6120,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q11,CS6200,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q11,CS6220,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q11,CS7800,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q11,DS4200,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q11,DS4300,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q11,DS5010,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q11,DS5020,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q11,DS5500,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q12,CS1700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q12,CS1720,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q12,CS2800,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q12,CS3650,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q12,CS4120,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q12,CS4130,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q12,CS4160,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q12,CS4400,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q12,CS4410,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q12,CS5001,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q12,CS5008,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q12,CS5400,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q12,CS5600,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q12,CS6120,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q12,CS6180,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q12,CS6410,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q12,CS7332,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q12,CS7400,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q12,DS4535,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q13,CS1700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q13,CS2100,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q13,CS2484,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q13,CS3100,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q13,CS3484,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q13,CS4130,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q13,CS4500,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q13,CS4530,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q13,CS5170,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q13,CS5200,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q13,CS5340,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q13,CS5345,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q13,CS5347,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q13,CS5350,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q13,CS5500,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q13,CS5600,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q13,CS6760,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q13,CS7340,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q13,DS3500,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q13,DS4200,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q13,DS5500,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q14,CS1700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q14,CS1720,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q14,CS2000,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q14,CS2100,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q14,CS2800,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q14,CS3100,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q14,CS4100,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q14,CS4180,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q14,CS4300,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q14,CS4360,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q14,CS4610,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q14,CS5010,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q14,CS5100,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q14,CS5180,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q14,CS5330,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q14,CS5335,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q14,CS5350,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q14,CS7268,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q14,CS7805,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q14,CY2550,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q14,CY4775,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q14,DS5010,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q15,CS1700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q15,CS2000,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q15,CS3520,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q15,CS4360,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q15,CS4400,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q15,CS5130,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q15,CS5250,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q15,CS5330,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q15,CS5335,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q15,CS5350,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q15,CS6130,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q15,CS6140,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q15,CS6220,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q15,CS7150,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q15,CS7250,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q15,CS7260,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q15,CS7268,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q15,CY5003,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q15,DS4200,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q15,DS4400,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q15,DS4440,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q15,DS5230,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q15,DS5500,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q16,CS1700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q16,CS1800,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q16,CS3484,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q16,CS3800,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q16,CS4100,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q16,CS4150,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q16,CS4180,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q16,CS4820,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q16,CS4850,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q16,CS5100,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q16,CS5150,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q16,CS5180,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q16,CS5850,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q16,CS6140,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q16,CS6220,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q16,CS6240,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q16,CS7340,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q16,CY4170,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q16,CY5010,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q16,CY5250,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q16,DS3050,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q16,DS4400,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q16,DS4420,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q16,DS5010,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q16,DS5220,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q17,CS1700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q17,CS1800,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q17,CS3800,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q17,CS4100,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q17,CS4120,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q17,CS4130,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q17,CS5002,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q17,CS5004,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q17,CS5347,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q17,CS6120,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q17,CS6180,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q17,CS7810,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q17,CY2550,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q17,CY3740,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q17,CY4740,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q17,CY4770,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q17,CY4775,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q17,CY5003,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q17,CY5065,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q17,CY5120,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q17,CY5130,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q17,CY5150,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q17,CY6740,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q17,CY6760,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q17,DS5220,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q17,DS5230,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q18,CS1700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q18,CS1720,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q18,CS2000,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q18,CS3484,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q18,CS3620,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q18,CS3650,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q18,CS4120,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q18,CS4130,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q18,CS4220,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q18,CS4500,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q18,CS4730,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q18,CS5001,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q18,CS5400,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q18,CS5520,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q18,CS6120,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q18,CS6180,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q18,CS6200,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q18,CS6220,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q18,CS6650,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q18,CS7400,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q18,CY5210,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q18,DS4300,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q18,DS4400,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q19,CS1700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q19,CS1800,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q19,CS2484,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q19,CS2700,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q19,CS3000,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q19,CS4805,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q19,CS4810,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q19,CS4820,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q19,CS4850,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q19,CS5002,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q19,CS5008,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q19,CS5100,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q19,CS5350,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q19,CS5800,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q19,CS7240,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q19,CS7800,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q19,CS7805,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q19,DS1300,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q19,DS3500,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q19,DS4300,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q20,CS1700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q20,CS2386,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q20,CS3386,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q20,CS3620,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q20,CS4130,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q20,CS4300,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q20,CS4360,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q20,CS4820,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q20,CS4850,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q20,CS5010,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q20,CS5150,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q20,CS5310,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q20,CS5350,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q20,CS5540,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q20,CS5850,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q20,CS6650,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q20,CY5200,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q20,CY5210,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q21,CS1700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q21,CS3200,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q21,CS3650,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q21,CS4550,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q21,CS4700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q21,CS4730,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q21,CS5001,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q21,CS5008,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q21,CS5610,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q21,CS5800,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q21,CS6140,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q21,CS6240,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q21,CS6620,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q21,CS6650,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q21,CS7240,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q21,CS7610,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q21,CY4170,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q21,CY5001,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q21,CY5065,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q21,CY5210,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q21,DS4300,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q22,CS1700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q22,CS2700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q22,CS2800,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q22,CS4410,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q22,CS4730,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q22,CS5350,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q22,CS5540,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q22,CS6760,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q22,CY2550,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q22,CY3740,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q22,CY4170,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q22,CY4775,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q22,CY5001,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q22,CY5010,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q22,CY5120,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q22,CY5130,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q22,CY5210,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q22,CY5240,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q22,CY6740,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q22,DS1300,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q23,CS1700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q23,CS2484,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q23,CS2700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q23,CS4050,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q23,CS4160,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q23,CS4400,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q23,CS5340,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q23,CS6220,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q23,CS6760,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q23,CS7800,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q23,CY2550,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q23,CY4100,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q23,CY4170,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q23,CY5010,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q23,CY5065,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q23,CY5240,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q23,CY7900,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q23,DS1300,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q23,DS4200,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q23,DS5010,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q23,DS5500,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q24,CS1700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q24,CS1800,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q24,CS5002,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q24,CS5130,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q24,CS5180,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q24,CS5310,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q24,CS6240,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q24,CS7150,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q24,CS7200,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q24,CS7240,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q24,CS7332,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q24,CS7810,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q24,DS3000,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q24,DS3050,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q24,DS4400,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q24,DS5010,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q24,DS5020,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q24,DS5110,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q25,CS1700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q25,CS3200,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q25,CS3484,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q25,CS3520,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q25,CS3620,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q25,CS3650,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q25,CS4400,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q25,CS4520,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q25,CS5004,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q25,CS5008,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q25,CS5130,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q25,CS5200,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q25,CS5340,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q25,CS5345,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q25,CS5520,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q25,CS5600,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q25,CS6410,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q25,CS6640,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q25,CS7140,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q25,CY5065,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q26,CS1700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q26,CS3700,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q26,CS4220,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q26,CS4500,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q26,CS4700,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q26,CS4730,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q26,CS5100,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q26,CS5130,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q26,CS5700,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q26,CS6240,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q26,CS6620,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q26,CS6640,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q26,CS6650,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q26,CS7240,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q26,CS7610,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q26,CS7840,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q26,CY5001,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q26,CY6120,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q26,DS3000,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q26,DS3050,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q26,DS4300,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q26,DS4535,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q26,DS5220,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q27,CS1700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q27,CS1720,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q27,CS4130,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q27,CS4180,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q27,CS4730,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q27,CS5008,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q27,CS5180,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q27,CS5330,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q27,CS5520,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q27,CS5965,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q27,CS6120,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q27,CS6140,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q27,CS6180,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q27,CS7140,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q27,CS7150,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q27,CS7268,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q27,CS7332,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q27,CY4760,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q27,CY5001,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q27,CY5770,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q27,CY6760,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q27,DS4400,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q27,DS4420,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q27,DS4440,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q28,CS1700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q28,CS2700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q28,CS4100,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q28,CS4400,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q28,CS5340,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q28,CS6140,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q28,CS6200,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q28,CS7200,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q28,CS7240,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q28,CS7250,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q28,CS7268,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q28,CS7800,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q28,CS7810,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q28,CS7840,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q28,DS1300,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q28,DS3000,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q28,DS3050,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q28,DS4200,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q28,DS4300,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q28,DS5020,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q29,CS1700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q29,CS3200,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q29,CS3700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q29,CS4120,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q29,CS4220,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q29,CS4550,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q29,CS4730,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q29,CS5100,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q29,CS5200,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q29,CS5610,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q29,CS5964,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q29,CS6120,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q29,CS6200,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q29,CS7240,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q29,CS7610,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q29,CY4930,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q29,CY5200,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q29,DS3000,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q29,DS4300,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q30,CS1700,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q30,CS2100,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q30,CS2800,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q30,CS3100,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q30,CS4130,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q30,CS4400,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q30,CS4410,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q30,CS4500,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q30,CS4530,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q30,CS4820,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q30,CS5001,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q30,CS5004,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q30,CS5010,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q30,CS5400,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q30,CS5500,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q30,CS5540,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q30,CS6410,1,proposed_catalog_assessment,team_review_pending,Related background or a narrower component of the stated learning goal.
+Q30,CS7400,2,proposed_catalog_assessment,team_review_pending,Direct catalog coverage of the learning goal described in the narrative.
+Q30,DS3500,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.
+Q30,DS5010,0,proposed_catalog_assessment,team_review_pending,The main catalog topic falls outside the stated learning goal or has only incidental vocabulary overlap.

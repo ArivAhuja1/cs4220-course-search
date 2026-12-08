@@ -1,0 +1,31 @@
+paraphrase_id,base_query,query,method,P@5,nDCG@5,Judged@5,base_nDCG@5,delta_nDCG@5
+P01,Q01,Find a class where I can create interactive web sites,BM25_no_stemming,0.6,0.8571968910711802,1.0,0.8571968910711802,0.0
+P01,Q01,Find a class where I can create interactive web sites,BM25,0.6,0.8683595134906049,1.0,0.850140288426797,0.01821922506380791
+P01,Q01,Find a class where I can create interactive web sites,Expansion_0.25,0.6,0.8683595134906049,1.0,0.9194888330036862,-0.051129319513081306
+P01,Q01,Find a class where I can create interactive web sites,Expansion_0.50,0.6,0.8683595134906049,1.0,0.9306514554231109,-0.06229194193250598
+P01,Q01,Find a class where I can create interactive web sites,QL,0.6,0.8683595134906049,1.0,0.7878483464942911,0.08051116699631378
+P01,Q01,Find a class where I can create interactive web sites,RM3,0.8,0.937708058067494,1.0,0.8683595134906049,0.0693485445768891
+P02,Q03,How can I turn data into charts that communicate clearly,BM25_no_stemming,0.4,0.322241767569368,1.0,0.2625111813898523,0.05973058617951571
+P02,Q03,How can I turn data into charts that communicate clearly,BM25,0.4,0.322241767569368,1.0,0.37589443221561203,-0.05365266464624402
+P02,Q03,How can I turn data into charts that communicate clearly,Expansion_0.25,0.4,0.48541544161007955,1.0,0.5572267702991202,-0.07181132868904061
+P02,Q03,How can I turn data into charts that communicate clearly,Expansion_0.50,0.6,0.6463734355488115,1.0,0.5572267702991202,0.08914666524969139
+P02,Q03,How can I turn data into charts that communicate clearly,QL,0.4,0.322241767569368,1.0,0.32141844008722237,0.0008233274821456416
+P02,Q03,How can I turn data into charts that communicate clearly,RM3,0.4,0.3318562444770065,1.0,0.5451460277895953,-0.2132897833125888
+P03,Q07,I want to learn about internet protocols and how computers communicate,BM25_no_stemming,0.6,0.4342290425657219,1.0,0.182728313912914,0.2515007286528079
+P03,Q07,I want to learn about internet protocols and how computers communicate,BM25,0.8,0.5525448245952542,1.0,0.2520733770000682,0.300471447595186
+P03,Q07,I want to learn about internet protocols and how computers communicate,Expansion_0.25,0.8,0.7061040217283273,1.0,0.5729191687400303,0.13318485298829696
+P03,Q07,I want to learn about internet protocols and how computers communicate,Expansion_0.50,0.8,0.7061040217283273,1.0,0.6265718333862743,0.079532188342053
+P03,Q07,I want to learn about internet protocols and how computers communicate,QL,0.8,0.5525448245952542,1.0,0.19234279082055245,0.3602020337747018
+P03,Q07,I want to learn about internet protocols and how computers communicate,RM3,0.8,0.5647006676617978,1.0,0.19234279082055245,0.3723578768412454
+P04,Q08,Find a course on writing phone applications,BM25_no_stemming,0.4,0.5463148455053497,1.0,0.8571968910711802,-0.31088204556583054
+P04,Q08,Find a course on writing phone applications,BM25,0.4,0.7878483464942911,1.0,0.7878483464942911,0.0
+P04,Q08,Find a course on writing phone applications,Expansion_0.25,0.4,0.7878483464942911,1.0,0.850140288426797,-0.06229194193250587
+P04,Q08,Find a course on writing phone applications,Expansion_0.50,0.4,0.7878483464942911,1.0,0.7878483464942911,0.0
+P04,Q08,Find a course on writing phone applications,QL,0.4,0.7878483464942911,1.0,0.7246005029668242,0.06324784352746693
+P04,Q08,Find a course on writing phone applications,RM3,0.4,0.7878483464942911,1.0,0.850140288426797,-0.06229194193250587
+P05,Q10,I need to manage huge datasets spread across multiple computers,BM25_no_stemming,0.0,0.0,1.0,0.0,0.0
+P05,Q10,I need to manage huge datasets spread across multiple computers,BM25,0.0,0.0,1.0,0.19234279082055245,-0.19234279082055245
+P05,Q10,I need to manage huge datasets spread across multiple computers,Expansion_0.25,0.2,0.2625111813898523,1.0,0.6265718333862743,-0.364060651996422
+P05,Q10,I need to manage huge datasets spread across multiple computers,Expansion_0.50,0.6,0.529453629348685,1.0,0.6326497549195461,-0.10319612557086111
+P05,Q10,I need to manage huge datasets spread across multiple computers,QL,0.0,0.0,1.0,0.13869012617430843,-0.13869012617430843
+P05,Q10,I need to manage huge datasets spread across multiple computers,RM3,0.0,0.0,1.0,0.13869012617430843,-0.13869012617430843

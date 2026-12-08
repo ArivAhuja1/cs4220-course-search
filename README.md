@@ -26,11 +26,25 @@ The saved source pages allow reproduction without fetching the current catalog. 
 - `Results/summary.json` records averaged results, settings and source hashes.
 - `Results/judgment_pool_for_review.csv` contains 180 unique query-course pairs pooled from all four methods. Separate reviewer and resolved-grade columns are intentionally empty.
 
-## Evaluation status
+## Expanded evaluation
 
-The ten existing queries are development examples. The expansion mappings use these examples. There is no independent held-out evaluation in this package. Existing judgments cover only part of the retrieved pool. For preliminary scoring, unjudged documents receive zero gain and Judged@5 reports coverage. An unjudged result has not been determined irrelevant.
+Run the 30-query comparison with:
 
-The current implementation and report do not establish completion of all grade-contract milestones. Additional queries, completed pooled judgments, independent partner annotations, individual contribution confirmation and final review remain necessary.
+```bash
+python src/run_full_evaluation.py
+```
+
+Results are saved under `Results/Extended`. This run compares the original four BM25 settings, a Dirichlet-smoothed query-likelihood control and RM3. It uses 10 development queries and 20 additional prospective test queries, 654 draft query-course assessments, and five paraphrases. Every query has at least 17 candidates. The rules and query split are dated and frozen in `Source/evaluation_freeze.json`.
+
+The 46 original grades are preserved. The 608 added catalog assessments are proposed labels for team review. They are identified by provenance in `proposed_judgments.csv`. The reported expanded scores use these draft grades.
+
+Each teammate has a blinded file containing the same 100 pairs across 10 queries. Complete the grade and reason columns separately before comparing decisions. Rerunning the retrieval experiment preserves these reviewer files.
+
+```bash
+python src/reconcile_reviews.py
+```
+
+This computes agreement from the two completed reviewer files and saves disagreements for resolution. See `Results/Extended/REVIEW_INSTRUCTIONS.txt`.
 
 ## Data sources
 
@@ -38,4 +52,6 @@ The current implementation and report do not establish completion of all grade-c
 - https://catalog.northeastern.edu/course-descriptions/ds/
 - https://catalog.northeastern.edu/course-descriptions/cy/
 
-The source snapshots were collected December 7, 2026. The submitted team preliminary report supplies the query intentions and existing grades. Porter stemming uses NLTK: https://www.nltk.org/api/nltk.stem.porter.html.
+The source snapshots were collected December 7, 2026. The submitted preliminary report supplies the original queries and 46 grades. Porter stemming uses NLTK: https://www.nltk.org/api/nltk.stem.porter.html.
+
+RM3 follows the query-likelihood posterior, relevance model and original-query interpolation described in section 2 of Rahimi and Yang (TREC 2016): https://trec.nist.gov/pubs/trec25/papers/georgetown-DD.pdf.

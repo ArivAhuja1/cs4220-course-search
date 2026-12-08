@@ -1,0 +1,479 @@
+[
+  {
+    "id": "Q01",
+    "query": "I want to learn how to build websites",
+    "narrative": "Build interactive websites. Web development is directly relevant. General software engineering or visualization tools may partially help. Network protocols and operating systems do not address the goal.",
+    "judgments": {
+      "CS4550": 2,
+      "CS4530": 1,
+      "DS4200": 1,
+      "CS4700": 0,
+      "CS3650": 0
+    },
+    "split": "development"
+  },
+  {
+    "id": "Q02",
+    "query": "How do I store app data and write SQL queries",
+    "narrative": "Learn relational databases and SQL for applications. Related application storage may partly help. Natural-language query processing and visualization are outside the main need.",
+    "judgments": {
+      "CS3200": 2,
+      "DS4300": 1,
+      "CS4520": 1,
+      "CS4120": 0,
+      "DS4200": 0
+    },
+    "split": "development"
+  },
+  {
+    "id": "Q03",
+    "query": "I want to make charts that explain a dataset",
+    "narrative": "Communicate data findings through visualizations. Data analysis is related. Graph traversal and graphics rendering are different tasks.",
+    "judgments": {
+      "DS4200": 2,
+      "CS2000": 1,
+      "DS4400": 1,
+      "CS4300": 0,
+      "CS3000": 0
+    },
+    "split": "development"
+  },
+  {
+    "id": "Q04",
+    "query": "Teach me to predict labels and find patterns in data",
+    "narrative": "Learn prediction and pattern discovery. Machine learning is directly relevant. Specialized learning courses partly help. Software design patterns do not meet the intent.",
+    "judgments": {
+      "DS4400": 2,
+      "DS4440": 1,
+      "CS4100": 1,
+      "CS3100": 0,
+      "CY2550": 0
+    },
+    "split": "development"
+  },
+  {
+    "id": "Q05",
+    "query": "I want to understand hacking risks and how to protect systems",
+    "narrative": "Learn technical attacks, vulnerabilities and defenses. Networking provides background. A legal discussion alone does not satisfy the technical goal.",
+    "judgments": {
+      "CY2550": 2,
+      "CY3740": 2,
+      "CS4700": 1,
+      "CY4170": 0
+    },
+    "split": "development"
+  },
+  {
+    "id": "Q06",
+    "query": "How do operating systems manage memory and threads",
+    "narrative": "Understand operating-system mechanisms for memory and concurrency. Language-level threads or distributed coordination only partly cover the goal.",
+    "judgments": {
+      "CS3650": 2,
+      "CS3520": 1,
+      "CS4730": 1,
+      "CS4520": 0
+    },
+    "split": "development"
+  },
+  {
+    "id": "Q07",
+    "query": "How does the internet move data between computers",
+    "narrative": "Understand networking protocols and computer communication. Network security is related. General data representation does not explain transport.",
+    "judgments": {
+      "CS4700": 2,
+      "CS3700": 2,
+      "CY4740": 1,
+      "CS3000": 0
+    },
+    "split": "development"
+  },
+  {
+    "id": "Q08",
+    "query": "I want to build an app for my phone",
+    "narrative": "Learn phone application development and interfaces. General interface design and software engineering partly help. Mobile robotics and wireless security do not teach phone app development.",
+    "judgments": {
+      "CS4520": 2,
+      "CS3484": 1,
+      "CS4530": 1,
+      "CS4610": 0,
+      "CY4760": 0
+    },
+    "split": "development"
+  },
+  {
+    "id": "Q09",
+    "query": "I want experience building and testing software with a team",
+    "narrative": "Learn the collaborative software development process, design and testing. Unrelated classes with team projects do not satisfy the goal.",
+    "judgments": {
+      "CS4530": 2,
+      "CS4500": 2,
+      "CS3100": 1,
+      "CS4150": 0,
+      "DS4400": 0
+    },
+    "split": "development"
+  },
+  {
+    "id": "Q10",
+    "query": "How do I store huge datasets across multiple computers",
+    "narrative": "Learn distributed storage for large datasets. Distributed systems and database foundations partly help. Single-machine data representation does not meet the intent.",
+    "judgments": {
+      "DS4300": 2,
+      "CS4730": 1,
+      "CS3200": 1,
+      "CS3000": 0
+    },
+    "split": "development"
+  },
+  {
+    "id": "Q11",
+    "query": "Find classes about indexing documents and ranking search results",
+    "narrative": "Learn document retrieval, indexing and ranking. Search systems courses are directly relevant. General databases or language processing provide partial background.",
+    "split": "heldout",
+    "proposed_direct_targets": [
+      "CS4220",
+      "CS6200"
+    ],
+    "proposed_partial_targets": [
+      "DS4300",
+      "CS4120",
+      "CS6120",
+      "CS3200",
+      "CS5200"
+    ]
+  },
+  {
+    "id": "Q12",
+    "query": "I want to understand how compilers translate programs into machine instructions",
+    "narrative": "Learn compilation, translation and code generation. Programming language theory and systems programming provide background.",
+    "split": "heldout",
+    "proposed_direct_targets": [
+      "CS4410",
+      "CS6410"
+    ],
+    "proposed_partial_targets": [
+      "CS4400",
+      "CS5400",
+      "CS7400",
+      "CS3650",
+      "CS5600"
+    ]
+  },
+  {
+    "id": "Q13",
+    "query": "Teach me to design interfaces and test them with real users",
+    "narrative": "Learn interface design, usability evaluation and user studies. GUI programming supports implementation but alone does not cover user research.",
+    "split": "heldout",
+    "proposed_direct_targets": [
+      "CS2484",
+      "CS5340",
+      "CS5345",
+      "CS5347",
+      "CS7340"
+    ],
+    "proposed_partial_targets": [
+      "CS3484",
+      "CS5170",
+      "CS6760",
+      "DS4200"
+    ]
+  },
+  {
+    "id": "Q14",
+    "query": "How can I program a robot to move around and react to its surroundings",
+    "narrative": "Learn robotics, sensing, motion and control. Computer vision and decision-making courses provide related components.",
+    "split": "heldout",
+    "proposed_direct_targets": [
+      "CS4610",
+      "CS5335"
+    ],
+    "proposed_partial_targets": [
+      "CS5330",
+      "CS4180",
+      "CS5180",
+      "CS4100",
+      "CS5100"
+    ]
+  },
+  {
+    "id": "Q15",
+    "query": "I want to recognize objects in images and process visual data",
+    "narrative": "Learn image analysis and computer vision. Deep learning can supply methods. Rendering images is a different task.",
+    "split": "heldout",
+    "proposed_direct_targets": [
+      "CS5330"
+    ],
+    "proposed_partial_targets": [
+      "DS4440",
+      "CS7150",
+      "DS4400",
+      "CS6140",
+      "CS6220"
+    ]
+  },
+  {
+    "id": "Q16",
+    "query": "How can computers learn from rewards while making a sequence of decisions",
+    "narrative": "Learn reinforcement learning and sequential decision making. General machine learning and intelligent agents provide background.",
+    "split": "heldout",
+    "proposed_direct_targets": [
+      "CS4180",
+      "CS5180"
+    ],
+    "proposed_partial_targets": [
+      "CS4100",
+      "CS5100",
+      "DS4400",
+      "CS6140",
+      "CS4150",
+      "CS5150"
+    ]
+  },
+  {
+    "id": "Q17",
+    "query": "Teach me to encrypt messages and understand the mathematics behind secure communication",
+    "narrative": "Learn cryptographic primitives, encryption and security proofs. General security and discrete mathematics provide partial foundations.",
+    "split": "heldout",
+    "proposed_direct_targets": [
+      "CY4770",
+      "CY4775",
+      "CY5120",
+      "CS7810"
+    ],
+    "proposed_partial_targets": [
+      "CS1800",
+      "CS5002",
+      "CY4740",
+      "CY6740",
+      "CY2550"
+    ]
+  },
+  {
+    "id": "Q18",
+    "query": "I want to analyze the words in documents and build language applications",
+    "narrative": "Learn natural language processing. Search, generative language models and text mining offer related tools.",
+    "split": "heldout",
+    "proposed_direct_targets": [
+      "CS4120",
+      "CS6120"
+    ],
+    "proposed_partial_targets": [
+      "CS4220",
+      "CS6200",
+      "CS6180",
+      "CS4130",
+      "CS6220"
+    ]
+  },
+  {
+    "id": "Q19",
+    "query": "How do I design fast algorithms and reason about their complexity",
+    "narrative": "Learn algorithm design, analysis and complexity. Data structures and discrete mathematics provide foundations.",
+    "split": "heldout",
+    "proposed_direct_targets": [
+      "CS3000",
+      "CS4810",
+      "CS5800",
+      "CS7800",
+      "CS4805",
+      "CS7805"
+    ],
+    "proposed_partial_targets": [
+      "CS2700",
+      "CS5008",
+      "CS1800",
+      "CS5002"
+    ]
+  },
+  {
+    "id": "Q20",
+    "query": "I want to build the rendering and physics parts of a video game engine",
+    "narrative": "Learn game engine architecture, rendering, animation and physical simulation. General game programming and graphics are related.",
+    "split": "heldout",
+    "proposed_direct_targets": [
+      "CS4850",
+      "CS5850"
+    ],
+    "proposed_partial_targets": [
+      "CS2386",
+      "CS3386",
+      "CS5540",
+      "CS4300",
+      "CS5310"
+    ]
+  },
+  {
+    "id": "Q21",
+    "query": "How do I store and analyze data using cloud computing services",
+    "narrative": "Learn cloud storage and computation. Distributed processing, systems and storage offer related background.",
+    "split": "heldout",
+    "proposed_direct_targets": [
+      "CS6620",
+      "CS6240"
+    ],
+    "proposed_partial_targets": [
+      "DS4300",
+      "CS6650",
+      "CS4730",
+      "CS7610",
+      "CS7240"
+    ]
+  },
+  {
+    "id": "Q22",
+    "query": "I want to investigate a computer break in and preserve digital evidence",
+    "narrative": "Learn digital forensics, incident investigation and evidence handling. General security and law are partial background.",
+    "split": "heldout",
+    "proposed_direct_targets": [
+      "CY5210"
+    ],
+    "proposed_partial_targets": [
+      "CY2550",
+      "CY5010",
+      "CY5001",
+      "CY3740",
+      "CY4170",
+      "CY5240"
+    ]
+  },
+  {
+    "id": "Q23",
+    "query": "Find classes about privacy law and the ethics of using personal data",
+    "narrative": "Learn privacy law, policy and ethical reasoning. Technical privacy engineering and security ethics offer partial coverage.",
+    "split": "heldout",
+    "proposed_direct_targets": [
+      "CY4170",
+      "CY5240",
+      "CS4050",
+      "CS4160"
+    ],
+    "proposed_partial_targets": [
+      "CS6760",
+      "CS2484",
+      "CS5340",
+      "CY5010"
+    ]
+  },
+  {
+    "id": "Q24",
+    "query": "Teach me to use linear algebra and probability to understand data science",
+    "narrative": "Learn mathematical foundations for data science, including vectors, matrices, probability and inference.",
+    "split": "heldout",
+    "proposed_direct_targets": [
+      "DS3000",
+      "DS5020"
+    ],
+    "proposed_partial_targets": [
+      "DS3050",
+      "CS7200",
+      "CS1800",
+      "CS5002",
+      "DS5110"
+    ]
+  },
+  {
+    "id": "Q25",
+    "query": "I want to write C++ programs that handle memory and concurrency safely",
+    "narrative": "Learn C++ and its memory and concurrency mechanisms. Systems courses offer related concepts.",
+    "split": "heldout",
+    "proposed_direct_targets": [
+      "CS3520"
+    ],
+    "proposed_partial_targets": [
+      "CS3650",
+      "CS5600",
+      "CS6640",
+      "CS3620",
+      "CS5008"
+    ]
+  },
+  {
+    "id": "Q26",
+    "query": "How can I design distributed applications that keep working when machines fail",
+    "narrative": "Learn fault tolerance, replication, consistency and distributed coordination. Networking, cloud and distributed storage provide related components.",
+    "split": "heldout",
+    "proposed_direct_targets": [
+      "CS4730",
+      "CS7610",
+      "CS6650"
+    ],
+    "proposed_partial_targets": [
+      "CS3700",
+      "CS4700",
+      "CS5700",
+      "CS6620",
+      "DS4300",
+      "CS7240"
+    ]
+  },
+  {
+    "id": "Q27",
+    "query": "I want to build deep neural networks and understand how they are trained",
+    "narrative": "Learn neural network architectures and training. General machine learning and specialized vision or language applications provide partial coverage.",
+    "split": "heldout",
+    "proposed_direct_targets": [
+      "DS4440",
+      "CS7150"
+    ],
+    "proposed_partial_targets": [
+      "DS4400",
+      "DS4420",
+      "CS6140",
+      "CS7140",
+      "CS5330",
+      "CS6120",
+      "CS6180"
+    ]
+  },
+  {
+    "id": "Q28",
+    "query": "Find classes about uncertainty entropy and measuring information",
+    "narrative": "Learn uncertainty, entropy and information theory. Probability, statistics and mathematical foundations provide related background.",
+    "split": "heldout",
+    "proposed_direct_targets": [
+      "DS3050",
+      "CS7840"
+    ],
+    "proposed_partial_targets": [
+      "DS5020",
+      "CS7200",
+      "DS3000",
+      "CS7810"
+    ]
+  },
+  {
+    "id": "Q29",
+    "query": "Teach me how database transactions indexes and query plans work",
+    "narrative": "Learn database management, transactions, indexes and query optimization. Distributed storage provides related foundations.",
+    "split": "heldout",
+    "proposed_direct_targets": [
+      "CS3200",
+      "CS5200",
+      "CS7240"
+    ],
+    "proposed_partial_targets": [
+      "DS4300",
+      "CS4730",
+      "CS7610"
+    ]
+  },
+  {
+    "id": "Q30",
+    "query": "How can I design and test a programming language",
+    "narrative": "Learn programming language semantics, design and implementation. Compilers, object-oriented design and logic supply related skills.",
+    "split": "heldout",
+    "proposed_direct_targets": [
+      "CS4400",
+      "CS5400",
+      "CS7400"
+    ],
+    "proposed_partial_targets": [
+      "CS4410",
+      "CS6410",
+      "CS5004",
+      "CS5010",
+      "CS2800",
+      "CS4820"
+    ]
+  }
+]

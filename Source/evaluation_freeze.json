@@ -1,0 +1,58 @@
+{
+  "created_at": "2026-12-07T21:09:55.759394-05:00",
+  "queries_sha256": "0cb35cda183d2fcfcd8ec2eca331e9cb8e6871653db171d03d33cae476f7a9c5",
+  "legacy_rule_design": "Twelve rules created earlier from the ten original development queries.",
+  "prospective_evaluation": "Twenty additional queries recorded before their first retrieval run. Legacy rules are fixed and will not be tuned on these results.",
+  "rules": [
+    [
+      "web sites",
+      "web development html css javascript"
+    ],
+    [
+      "sql",
+      "relational database database design"
+    ],
+    [
+      "charts",
+      "data visualization visual presentation"
+    ],
+    [
+      "predict labels",
+      "machine learning supervised classification"
+    ],
+    [
+      "patterns in data",
+      "machine learning clustering"
+    ],
+    [
+      "hacking",
+      "cybersecurity vulnerabilities security attacks"
+    ],
+    [
+      "operating systems",
+      "processes memory synchronization concurrency"
+    ],
+    [
+      "internet",
+      "networks protocols routing transport"
+    ],
+    [
+      "phone",
+      "mobile application android ios"
+    ],
+    [
+      "software with a team",
+      "software engineering testing development"
+    ],
+    [
+      "huge datasets",
+      "large scale distributed storage"
+    ],
+    [
+      "multiple computers",
+      "distributed systems databases"
+    ]
+  ],
+  "legacy_source_sha256": "dba1f86bd1bee2e56ccb8f49c80f258337f7a2cee06591013277cf74aeba7a0f",
+  "proposed_labels_require_team_review": true
+}

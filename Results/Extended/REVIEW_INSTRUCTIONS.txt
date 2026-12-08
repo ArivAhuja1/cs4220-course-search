@@ -1,0 +1,16 @@
+Independent relevance review
+
+Ariv and Shivaan each have a separate CSV with the same 100 query-course pairs from 10 queries. Each file shows the query, its narrative and the full catalog description. The rows are shuffled differently, and proposed labels and retrieval methods are hidden.
+
+Each reviewer should enter a grade of 0, 1 or 2 and a short reason in their own file before comparing answers.
+
+2 means the course directly teaches the requested topic.
+1 means the course provides related background or partial coverage.
+0 means its main topic is outside the stated learning goal.
+
+After both files are complete, run:
+python src/reconcile_reviews.py
+
+The script reports raw agreement and Cohen's kappa and creates a disagreement sheet. Discuss differences and record a resolved grade and reason. Review the additional proposed judgments against the catalog descriptions as part of the final team review.
+
+The current experiment tables use the draft relevance assessments. Agreement must be calculated from the actual independent ratings.

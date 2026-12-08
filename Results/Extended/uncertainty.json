@@ -1,0 +1,37 @@
+{
+  "seed": 2026,
+  "replicates": 10000,
+  "basis": "provisional catalog judgments",
+  "comparisons": {
+    "RM3_vs_QL": {
+      "mean_delta_nDCG@5": 0.033397195819464695,
+      "bootstrap95": [
+        -0.021808445076645117,
+        0.08867800402071233
+      ],
+      "wins": 8,
+      "ties": 5,
+      "losses": 7
+    },
+    "Expansion_0.50_vs_BM25": {
+      "mean_delta_nDCG@5": 0.0,
+      "bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "ties": 20,
+      "losses": 0
+    },
+    "BM25_vs_BM25_no_stemming": {
+      "mean_delta_nDCG@5": 0.07360143194189392,
+      "bootstrap95": [
+        -0.008595963053283313,
+        0.16440912832421978
+      ],
+      "wins": 11,
+      "ties": 2,
+      "losses": 7
+    }
+  }
+}
