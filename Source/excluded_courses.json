@@ -1,0 +1,866 @@
+[
+  {
+    "id": "CS1200",
+    "code": "CS 1200",
+    "title": "First Year Seminar",
+    "level": "undergraduate",
+    "description": "Seeks to support students in their transition to Northeastern and in their holistic development as they become responsible members of the college and university communities. Incorporates large group discussion, small group activities, and self-reflection in order to facilitate connections with faculty, staff, and peers; promote utilization of appropriate campus resources; and assist with academic and personal goal setting.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS1210",
+    "code": "CS 1210",
+    "title": "Professional Development for Khoury Co-op",
+    "level": "undergraduate",
+    "description": "Continues the preparation of students for careers in the computing and information fields by discussing co-op and co-op processes. Offers students an opportunity to prepare a professional resum\u00e9; practice proper interviewing techniques; explore current job opportunities; learn how to engage in the job and referral process; and to understand co-op policies, procedures, and expectations. Discusses professional behavior and ethical issues in the workplace.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS1802",
+    "code": "CS 1802",
+    "title": "Seminar for CS 1800",
+    "level": "undergraduate",
+    "description": "Accompanies CS 1800. Illustrates topics from the lecture course through discussions, quizzes, and homework assignments.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS1990",
+    "code": "CS 1990",
+    "title": "Elective",
+    "level": "undergraduate",
+    "description": "Offers elective credit for courses taken at other academic institutions. May be repeated without limit.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS2001",
+    "code": "CS 2001",
+    "title": "Lab for CS 2000",
+    "level": "undergraduate",
+    "description": "Accompanies CS 2000. Covers topics from the course through various experiments.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS2101",
+    "code": "CS 2101",
+    "title": "Lab for CS 2100",
+    "level": "undergraduate",
+    "description": "Accompanies CS 2100. Covers topics from the course through various experiments.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS2545",
+    "code": "CS 2545",
+    "title": "Introduction to Computer Science Research",
+    "level": "undergraduate",
+    "description": "Introduces students to research in the fields of computer science, information science, data science, and cybersecurity. Explores how the scientific method is applied to these fields and covers the breadth of subareas of specialty that exist. Offers students an opportunity to practice how to locate and read scientific literature in different subareas. Also offers students an overview of graduate education in these fields.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS2701",
+    "code": "CS 2701",
+    "title": "Lab for CS 2700",
+    "level": "undergraduate",
+    "description": "Accompanies CS 2700. Covers topics from the course and offers students additional opportunities to engage with course material.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS2990",
+    "code": "CS 2990",
+    "title": "Elective",
+    "level": "undergraduate",
+    "description": "Offers elective credit for courses taken at other academic institutions. May be repeated without limit.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS2991",
+    "code": "CS 2991",
+    "title": "Research in Computer Science",
+    "level": "undergraduate",
+    "description": "Offers an opportunity to conduct introductory-level research or creative endeavors under faculty supervision. May be repeated three times.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS2992",
+    "code": "CS 2992",
+    "title": "Research",
+    "level": "undergraduate",
+    "description": "Offers an opportunity to document student contributions to research projects or creative endeavors.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS3001",
+    "code": "CS 3001",
+    "title": "Recitation for CS 3000",
+    "level": "undergraduate",
+    "description": "Accompanies CS 3000. Provides students with additional opportunities to ask questions and engage with course material.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS3101",
+    "code": "CS 3101",
+    "title": "Lab for CS 3100",
+    "level": "undergraduate",
+    "description": "Accompanies CS 3100. Covers topics from the course and provides students with additional opportunities to engage with course material.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS3990",
+    "code": "CS 3990",
+    "title": "Elective",
+    "level": "undergraduate",
+    "description": "Offers elective credit for courses taken at other academic institutions. May be repeated without limit.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4350",
+    "code": "CS 4350",
+    "title": "Empirical Research Methods",
+    "level": "undergraduate",
+    "description": "Evaluates and conducts empirical research, focusing on students\u2019 use of empirical methods to study the effectiveness and organizational/social impact of information systems and technologies. Empirical research involves a number of broad steps including identifying problems; developing specific hypotheses; collecting data relevant to the hypotheses; analyzing the data; and considering alternative explanations for the empirical findings. Some of the most commonly used research techniques, such as surveys, experiments, and ethnographic methods, are discussed. Additional topics include the ethics of data collection and experimentation in behavioral science. Although the course focuses primarily on the relationship between formulating research questions and implementing the appropriate methods to answer them, students can expect to apply the statistical techniques learned in the course prerequisites.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4545",
+    "code": "CS 4545",
+    "title": "Research Practicum",
+    "level": "undergraduate",
+    "description": "Offers practice in research skills and application of those skills to group research projects in computer science, information science, data science, and cybersecurity. Skills include reading technical papers, literature survey of related work, developing independent research questions, research process, and written and verbal communication. Students have the opportunity to practice their skills on research projects guided by faculty mentors, and at the end of the semester present the culmination of their work. Students document their results incorporating feedback from instructor and faculty mentor.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4830",
+    "code": "CS 4830",
+    "title": "System Specification, Verification, and Synthesis",
+    "level": "undergraduate",
+    "description": "Covers the fundamental topics in formal modeling and specification (transition systems, temporal logic, regular and omega-regular languages, safety and liveness properties, etc.); computer-aided verification (state-space exploration, model checking, bounded-model checking, binary-decision diagrams, symbolic model checking, etc.); compositionality and assume-guarantee reasoning; contracts; and component-based design. Also covers fundamental topics in computer-aided synthesis of correct-by-construction systems, starting from high-level formal specifications or from example scenarios. Designing large and complex systems (digital circuits, embedded control systems such as automated vehicles, computerized healthcare devices such as pacemakers, cyber-physical systems such as automated intersections, etc.) and their software cannot be done by hand. Instead, designers use computer-aided techniques that allow them to build system models and verify correctness of the design before the real system is actually built.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4955",
+    "code": "CS 4955",
+    "title": "Computer Science Teaching Seminar",
+    "level": "undergraduate",
+    "description": "Introduces techniques and frameworks to prepare undergraduate students to become more effective teaching assistants in the field of computer science. Students analyze and reflect on literature, case studies, and real examples of teaching computer science. Offers students an opportunity to participate within in-class activities to learn presentation skills, to practice speaking to different audience sizes, and to learn how to work with different types of audiences. Culminates with a final capstone project in which students prepare and present a lecture on a topic in computer science. Successful students are prepared for careers in teaching, presenting technical content when pursuing graduate studies, and for presenting technical information in industry.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4970",
+    "code": "CS 4970",
+    "title": "Junior/Senior Honors Project 1",
+    "level": "undergraduate",
+    "description": "Focuses on in-depth project in which a student conducts research or produces a product related to the student\u2019s major field. Combined with Junior/Senior Project 2 or college-defined equivalent for 8 credit honors in the discipline project.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4971",
+    "code": "CS 4971",
+    "title": "Junior/Senior Honors Project 2",
+    "level": "undergraduate",
+    "description": "Focuses on second semester of in-depth project in which a student conducts research or produces a product related to the student\u2019s major field.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4990",
+    "code": "CS 4990",
+    "title": "Elective",
+    "level": "undergraduate",
+    "description": "Offers elective credit for courses taken at other academic institutions. May be repeated without limit.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4991",
+    "code": "CS 4991",
+    "title": "Research",
+    "level": "undergraduate",
+    "description": "Offers an opportunity to conduct research under faculty supervision. May be repeated up to three times.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4992",
+    "code": "CS 4992",
+    "title": "Directed Study",
+    "level": "undergraduate",
+    "description": "Focuses on student examining standard computer science material in fresh ways or new computer science material that is not covered in formal courses. May be repeated up to three times.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4998",
+    "code": "CS 4998",
+    "title": "Research",
+    "level": "undergraduate",
+    "description": "Offers an opportunity to document student contributions to research projects or creative endeavors.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5003",
+    "code": "CS 5003",
+    "title": "Recitation for CS 5001",
+    "level": "graduate",
+    "description": "Provides a small-group discussion format to cover material in CS 5001.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5005",
+    "code": "CS 5005",
+    "title": "Recitation for CS 5004",
+    "level": "graduate",
+    "description": "Provides small-group discussion format to cover material in CS 5004.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5009",
+    "code": "CS 5009",
+    "title": "Recitation for CS 5008",
+    "level": "graduate",
+    "description": "Provides small-group active learning format to augment material in CS 5008.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5011",
+    "code": "CS 5011",
+    "title": "Recitation for CS 5010",
+    "level": "graduate",
+    "description": "Provides small-group discussion format to cover material in CS 5010.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5131",
+    "code": "CS 5131",
+    "title": "Recitation for CS 5130",
+    "level": "graduate",
+    "description": "Provides small-group discussion format to cover material in CS 5130.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5976",
+    "code": "CS 5976",
+    "title": "Directed Study",
+    "level": "graduate",
+    "description": "Focuses on student examining standard computer science material in fresh ways or new computer science material that is not covered in formal courses. May be repeated up to three times.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS6350",
+    "code": "CS 6350",
+    "title": "Empirical Research Methods",
+    "level": "graduate",
+    "description": "Presents an overview of methods for conducting empirical research within computer science. These methods help provide objective answers to questions about the usability, effectiveness, and acceptability of systems. The course covers the basics of the scientific method, building from a survey of objective measures to the fundamentals of hypothesis testing using relatively simple research designs, and on to more advanced research designs and statistical methods. The course also includes a significant amount of fieldwork, spanning the design, conduct, and presentation of small empirical studies.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS6954",
+    "code": "CS 6954",
+    "title": "Co-op Work Experience - Half-Time",
+    "level": "graduate",
+    "description": "Provides eligible students with an opportunity for work experience. May be repeated without limit.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS6955",
+    "code": "CS 6955",
+    "title": "Co-op Work Experience Abroad - Half-Time",
+    "level": "graduate",
+    "description": "Provides eligible students with an opportunity for work experience abroad. May be repeated once.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS6962",
+    "code": "CS 6962",
+    "title": "Elective",
+    "level": "graduate",
+    "description": "Offers elective credit for courses taken at other academic institutions. May be repeated without limit.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS6964",
+    "code": "CS 6964",
+    "title": "Co-op Work Experience",
+    "level": "graduate",
+    "description": "Provides eligible students with an opportunity for work experience. May be repeated without limit.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS6965",
+    "code": "CS 6965",
+    "title": "Co-op Work Experience Abroad",
+    "level": "graduate",
+    "description": "Provides eligible students with an opportunity for work experience abroad. May be repeated without limit.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS6966",
+    "code": "CS 6966",
+    "title": "Practicum",
+    "level": "graduate",
+    "description": "Provides eligible students with an opportunity for practical experience.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS6983",
+    "code": "CS 6983",
+    "title": "Topics in Computer Science",
+    "level": "graduate",
+    "description": "Offers various topics in computer science. May be repeated once.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7170",
+    "code": "CS 7170",
+    "title": "Seminar in Artificial Intelligence",
+    "level": "graduate",
+    "description": "Offers students an opportunity to read and present various survey and research papers in artificial intelligence. May be repeated up to five times for a maximum of 24 semester hours. Faculty supervisor and topics vary from semester to semester.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7180",
+    "code": "CS 7180",
+    "title": "Special Topics in Artificial Intelligence",
+    "level": "graduate",
+    "description": "Offers various topics on artificial intelligence. May be repeated up to two times.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7270",
+    "code": "CS 7270",
+    "title": "Seminar in Database Systems",
+    "level": "graduate",
+    "description": "Gives students the opportunity to read and present various survey and research papers in database systems. Faculty supervisor and topics vary from semester to semester. May be repeated once.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7280",
+    "code": "CS 7280",
+    "title": "Special Topics in Database Management",
+    "level": "graduate",
+    "description": "Offers various topics. Possible areas include object-oriented database systems and distributed database systems. May be repeated up to two times.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7290",
+    "code": "CS 7290",
+    "title": "Special Topics in Data Science",
+    "level": "graduate",
+    "description": "Offers special topics in data science, including machine learning, statistics, data mining, parallel and distributed data analysis, database systems, information retrieval, knowledge representation, information visualization, natural language processing, computational biology and bioinformatics, computational social science, digital humanities, health informatics, business, and predictive analytics. May be repeated once for up to 8 total credits.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7295",
+    "code": "CS 7295",
+    "title": "Special Topics in Data Visualization",
+    "level": "graduate",
+    "description": "Offers various topics in data visualization. May be repeated once.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7300",
+    "code": "CS 7300",
+    "title": "Empirical Research Methods for Human Computer Interaction",
+    "level": "graduate",
+    "description": "Introduces concepts related to human subject studies for human computer interaction and personal health informatics. Discusses the methodological foundations, as well as issues of practical implementation and use. Provides an overview of the most common experimental designs used in these fields, and how studies should be proposed, conducted, analyzed, and documented for publication. Covers qualitative methods, including interviewing and focus groups, along with approaches to inductive qualitative data analysis. Methods discussed in the course are useful in any area of science that involves the application of the scientific method to situations involving people interacting with computational artifacts or systems, including observation, hypothesis formation, measurement, and descriptive and inferential statistical analyses.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7375",
+    "code": "CS 7375",
+    "title": "Seminar in Human-Computer Interaction",
+    "level": "graduate",
+    "description": "Offers students an opportunity to read and present various survey and research papers in human-computer interaction, computer-supported collaborative work, data visualization, social computing, design, critical computing, accessibility, game design, health informatics, personal health informatics, human-robot interaction, or HCI in security. May be repeated once.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7380",
+    "code": "CS 7380",
+    "title": "Special Topics in Graphics/Image Processing",
+    "level": "graduate",
+    "description": "Offers various topics on graphics/image processing. May be repeated up to two times.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7390",
+    "code": "CS 7390",
+    "title": "Special Topics in Human-Centered Computing",
+    "level": "graduate",
+    "description": "Offers various topics in human-centered computing. May be repeated once.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7430",
+    "code": "CS 7430",
+    "title": "Formal Specification, Verification, and Synthesis",
+    "level": "graduate",
+    "description": "Covers software and system modeling (how to formally describe the behavior of software and systems); specification (how to formally state the properties that the system should have); verification (how to check whether\u2014and ultimately prove\u2014that a system satisfies its specification); and synthesis (how to automatically generate software and systems that are \"correct-by-construction\").",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7470",
+    "code": "CS 7470",
+    "title": "Seminar in Programming Languages",
+    "level": "graduate",
+    "description": "Gives students the opportunity to read and present various survey and research papers in programming languages. Faculty supervisor and topics vary from semester to semester. May be repeated three times for a maximum of 16 total semester hours.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7480",
+    "code": "CS 7480",
+    "title": "Special Topics in Programming Language",
+    "level": "graduate",
+    "description": "Offers various topics in programming language. May be repeated up to two times.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7485",
+    "code": "CS 7485",
+    "title": "Special Topics in Formal Methods",
+    "level": "graduate",
+    "description": "Offers various topics in formal methods. May be repeated without limit.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7575",
+    "code": "CS 7575",
+    "title": "Seminar in Software Engineering",
+    "level": "graduate",
+    "description": "Gives students the opportunity to read and present various survey and research papers in software engineering. Faculty supervisor and topics vary from semester to semester. May be repeated once.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7580",
+    "code": "CS 7580",
+    "title": "Special Topics in Software Engineering",
+    "level": "graduate",
+    "description": "Offers various topics on software engineering. May be repeated up to two times.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7670",
+    "code": "CS 7670",
+    "title": "Seminar in Computer Systems",
+    "level": "graduate",
+    "description": "Gives students the opportunity to read and present various survey and research papers in computer systems. Faculty supervisor and topics vary from semester to semester. May be repeated three times for a maximum of 16 total semester hours.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7675",
+    "code": "CS 7675",
+    "title": "Master's Research",
+    "level": "graduate",
+    "description": "Exposes students to research in the fields of computer sciences. Explores how the scientific method is applied to these fields and covers the breadth of subareas of specialty that exist. Offers students an opportunity to practice how to locate and read scientific literature in different subareas. May be repeated once.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7680",
+    "code": "CS 7680",
+    "title": "Special Topics in Computer Systems",
+    "level": "graduate",
+    "description": "Offers various topics on computer systems. May be repeated up to two times.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7770",
+    "code": "CS 7770",
+    "title": "Seminar in Computer Networks",
+    "level": "graduate",
+    "description": "Gives students the opportunity to read and present various survey and research papers in computer networks. Faculty supervisor and topics vary from semester to semester. May be repeated up to three times.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7775",
+    "code": "CS 7775",
+    "title": "Seminar in Computer Security",
+    "level": "graduate",
+    "description": "Gives students the opportunity to read and present various survey and research papers in cryptography and computer security. Faculty supervisor and topics vary from semester to semester. May be repeated up to three times.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7870",
+    "code": "CS 7870",
+    "title": "Seminar in Theoretical Computer Science",
+    "level": "graduate",
+    "description": "Gives students the opportunity to read and present various survey and research papers in theoretical computer science. Faculty supervisor and topics vary from semester to semester. May be repeated three times for a maximum of 16 total semester hours.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7880",
+    "code": "CS 7880",
+    "title": "Special Topics in Theoretical Computer Science",
+    "level": "graduate",
+    "description": "Covers various topics including advanced cryptography, approximation algorithms, complexity theory, computational algebra, distributed computing, formal verification, network algorithms, online computation, parallel computing, and randomness and computation. May be repeated up to two times.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7962",
+    "code": "CS 7962",
+    "title": "Elective",
+    "level": "graduate",
+    "description": "Offers elective credit for courses taken at other academic institutions. May be repeated without limit.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7976",
+    "code": "CS 7976",
+    "title": "Directed Study",
+    "level": "graduate",
+    "description": "Focuses on student examining standard computer science material in fresh ways or new computer science material that is not covered in formal courses. May be repeated without limit.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7980",
+    "code": "CS 7980",
+    "title": "Research Capstone",
+    "level": "graduate",
+    "description": "Offers students a culminating experience to demonstrate proficiency in key concepts learned throughout their programs in the core and elective courses. Designed to reinforce concepts in ethics and basic concepts in research, beyond an emphasis on the technical principles learned throughout the program.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7986",
+    "code": "CS 7986",
+    "title": "Research",
+    "level": "graduate",
+    "description": "Offers students an opportunity to conduct full-time research under faculty supervision.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7990",
+    "code": "CS 7990",
+    "title": "Thesis",
+    "level": "graduate",
+    "description": "Offers selected work with the agreement of a project supervisor. May be repeated once.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7996",
+    "code": "CS 7996",
+    "title": "Thesis Continuation - Half-Time",
+    "level": "graduate",
+    "description": "Offers continued thesis work conducted under the supervision of a departmental faculty.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS8674",
+    "code": "CS 8674",
+    "title": "Master\u2019s Project",
+    "level": "graduate",
+    "description": "Offers selected work with the agreement of a project supervisor. May be repeated once.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS8948",
+    "code": "CS 8948",
+    "title": "Research Work Experience - Half-Time",
+    "level": "graduate",
+    "description": "Provides an opportunity for all doctoral students to engage in industry research in the area of their dissertation. Doctoral students register for this course before starting their off-campus internship. May be repeated up to five times.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS8949",
+    "code": "CS 8949",
+    "title": "Research Work Experience",
+    "level": "graduate",
+    "description": "Provides an opportunity for all doctoral students to engage in industry research in the area of their dissertation. Doctoral students register for this course before starting their off-campus internships. May be repeated without limit.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS8982",
+    "code": "CS 8982",
+    "title": "Readings",
+    "level": "graduate",
+    "description": "Offers selected readings under the supervision of a faculty member. May be repeated without limit.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS8986",
+    "code": "CS 8986",
+    "title": "Research",
+    "level": "graduate",
+    "description": "Offers an opportunity to conduct full-time research under faculty supervision. May be repeated without limit.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS9000",
+    "code": "CS 9000",
+    "title": "PhD Candidacy Achieved",
+    "level": "graduate",
+    "description": "Indicates successful completion of the doctoral comprehensive exam.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS9990",
+    "code": "CS 9990",
+    "title": "Dissertation Term 1",
+    "level": "graduate",
+    "description": "Offers selected work with the agreement of a thesis supervisor.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS9991",
+    "code": "CS 9991",
+    "title": "Dissertation Term 2",
+    "level": "graduate",
+    "description": "Offers dissertation supervision by members of the department.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS9996",
+    "code": "CS 9996",
+    "title": "Dissertation Continuation",
+    "level": "graduate",
+    "description": "Continues work with the agreement of a thesis supervisor.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "DS1990",
+    "code": "DS 1990",
+    "title": "Elective",
+    "level": "undergraduate",
+    "description": "Offers elective credit for courses taken at other academic institutions. May be repeated without limit.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  },
+  {
+    "id": "DS2990",
+    "code": "DS 2990",
+    "title": "Elective",
+    "level": "undergraduate",
+    "description": "Offers elective credit for courses taken at other academic institutions. May be repeated without limit.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  },
+  {
+    "id": "DS2991",
+    "code": "DS 2991",
+    "title": "Research in Data Science",
+    "level": "undergraduate",
+    "description": "Offers an opportunity to conduct introductory-level research or creative endeavors under faculty supervision. May be repeated three times.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  },
+  {
+    "id": "DS3990",
+    "code": "DS 3990",
+    "title": "Elective",
+    "level": "undergraduate",
+    "description": "Offers elective credit for courses taken at other academic institutions. May be repeated without limit.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  },
+  {
+    "id": "DS4970",
+    "code": "DS 4970",
+    "title": "Junior/Senior Honors Project 1",
+    "level": "undergraduate",
+    "description": "Focuses on in-depth project in which a student conducts research or produces a product related to the student\u2019s major field. Combined with Junior/Senior Project 2 or college-defined equivalent for 8 credit honors in the discipline project.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  },
+  {
+    "id": "DS4971",
+    "code": "DS 4971",
+    "title": "Junior/Senior Honors Project 2",
+    "level": "undergraduate",
+    "description": "Focuses on second semester of in-depth project in which a student conducts research or produces a product related to the student\u2019s major field.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  },
+  {
+    "id": "DS4990",
+    "code": "DS 4990",
+    "title": "Elective",
+    "level": "undergraduate",
+    "description": "Offers elective credit for courses taken at other academic institutions. May be repeated without limit.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  },
+  {
+    "id": "DS4991",
+    "code": "DS 4991",
+    "title": "Research",
+    "level": "undergraduate",
+    "description": "Offers an opportunity to conduct research under faculty supervision.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  },
+  {
+    "id": "DS4992",
+    "code": "DS 4992",
+    "title": "Directed Study",
+    "level": "undergraduate",
+    "description": "Offers independent work under the direction of members of the department on a chosen topic. May be repeated without limit.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  },
+  {
+    "id": "DS4996",
+    "code": "DS 4996",
+    "title": "Experiential Education Directed Study",
+    "level": "undergraduate",
+    "description": "Draws upon the student\u2019s approved experiential activity and integrates it with study in the academic major. Restricted to those students who are using it to fulfill their experiential education requirement. May be repeated without limit.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  },
+  {
+    "id": "DS4997",
+    "code": "DS 4997",
+    "title": "Data Science Thesis",
+    "level": "undergraduate",
+    "description": "Offers students an opportunity to prepare an undergraduate thesis under faculty supervision.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  },
+  {
+    "id": "DS4998",
+    "code": "DS 4998",
+    "title": "Data Science Thesis Continuation",
+    "level": "undergraduate",
+    "description": "Focuses on student continuing to prepare an undergraduate thesis under faculty supervision.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  },
+  {
+    "id": "DS6962",
+    "code": "DS 6962",
+    "title": "Elective",
+    "level": "graduate",
+    "description": "Offers elective credit for courses taken at other academic institutions. May be repeated without limit.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  },
+  {
+    "id": "DS7990",
+    "code": "DS 7990",
+    "title": "Thesis",
+    "level": "graduate",
+    "description": "Offers selected work with the agreement of a project supervisor. May be repeated once.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  },
+  {
+    "id": "DS8982",
+    "code": "DS 8982",
+    "title": "Readings",
+    "level": "graduate",
+    "description": "Offers selected readings under the supervision of a faculty member. May be repeated without limit.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  },
+  {
+    "id": "CY2990",
+    "code": "CY 2990",
+    "title": "Elective",
+    "level": "undergraduate",
+    "description": "Offers elective credit for courses taken at other academic institutions. May be repeated without limit.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY2991",
+    "code": "CY 2991",
+    "title": "Research in Cybersecurity",
+    "level": "undergraduate",
+    "description": "Offers an opportunity to conduct introductory-level research or creative endeavors under faculty supervision. May be repeated three times.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY3990",
+    "code": "CY 3990",
+    "title": "Elective",
+    "level": "undergraduate",
+    "description": "Offers elective credit for courses taken at other academic institutions. May be repeated without limit.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY4970",
+    "code": "CY 4970",
+    "title": "Junior/Senior Honors Project 1",
+    "level": "undergraduate",
+    "description": "Focuses on in-depth project in which a student conducts research or produces a product related to the student\u2019s major field. Combined with Junior/Senior Project 2 or college-defined equivalent for 8 credit honors in the discipline project.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY4971",
+    "code": "CY 4971",
+    "title": "Junior/Senior Honors Project 2",
+    "level": "undergraduate",
+    "description": "Focuses on second semester of in-depth project in which a student conducts research or produces a product related to the student\u2019s major field.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY5976",
+    "code": "CY 5976",
+    "title": "Directed Study",
+    "level": "graduate",
+    "description": "Seeks to provide cybersecurity (CY) students with the training experience of working on a specific IA project under the direction of an CY instructor. The instructor provides students with a plan of seminar sessions, including lectures, research, and development of project deliverables and with direction to complete the course. May be repeated without limit.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY5984",
+    "code": "CY 5984",
+    "title": "Research",
+    "level": "graduate",
+    "description": "Offers an opportunity to conduct research under faculty supervision. May be repeated without limit.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY6200",
+    "code": "CY 6200",
+    "title": "Special Topics in IT Security Governance, Risk, and Compliance",
+    "level": "graduate",
+    "description": "Offers various topics in IT security governance, risk, and compliance. May be repeated for up to 8 total credits.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY6962",
+    "code": "CY 6962",
+    "title": "Elective",
+    "level": "graduate",
+    "description": "Offers elective credit for courses taken at other academic institutions. May be repeated without limit.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY7790",
+    "code": "CY 7790",
+    "title": "Special Topics in Security and Privacy",
+    "level": "graduate",
+    "description": "Offers various topics in security and privacy. May be repeated for up to 8 total credits.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY7962",
+    "code": "CY 7962",
+    "title": "Elective",
+    "level": "graduate",
+    "description": "Offers elective credit for courses taken at other academic institutions. May be repeated without limit.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY7990",
+    "code": "CY 7990",
+    "title": "Thesis",
+    "level": "graduate",
+    "description": "Offers selected work with the agreement of a project supervisor. May be repeated without limit.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY8982",
+    "code": "CY 8982",
+    "title": "Readings",
+    "level": "graduate",
+    "description": "Offers selected readings under the supervision of a faculty member. May be repeated without limit.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY9000",
+    "code": "CY 9000",
+    "title": "PhD Candidacy Achieved",
+    "level": "graduate",
+    "description": "Indicates successful completion of program requirements for PhD candidacy.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY9990",
+    "code": "CY 9990",
+    "title": "Dissertation Term 1",
+    "level": "graduate",
+    "description": "Offers selected work with the agreement of a thesis supervisor.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY9991",
+    "code": "CY 9991",
+    "title": "Dissertation Term 2",
+    "level": "graduate",
+    "description": "Offers dissertation supervision by members of the department.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY9996",
+    "code": "CY 9996",
+    "title": "Dissertation Continuation",
+    "level": "graduate",
+    "description": "Continues work with the agreement of a thesis supervisor.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  }
+]

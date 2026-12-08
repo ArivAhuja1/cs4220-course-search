@@ -1,0 +1,1266 @@
+[
+  {
+    "id": "CS1700",
+    "code": "CS 1700",
+    "title": "Society of Minds: AI for Everyone",
+    "level": "undergraduate",
+    "description": "Introduces artificial intelligence for noncomputer science majors. Explores key AI concepts; applications; and ethical considerations such as fairness, transparency, accountability, and privacy. Engages with real-world case studies, discussions, and hands-on exercises to offer students an opportunity to develop a deeper understanding of AI\u2019s strengths, limitations, and societal impact. Topics include AI history, generative AI, and machine learning, with applications in business, science, and the arts. Focuses on critically assessing AI output and identifying key evaluation criteria for AI-generated content. Students use AI to analyze data, explore intelligent decision support, assess AI risks and benefits, and employ AI as a creative collaborator. No prior technical background is required.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS1720",
+    "code": "CS 1720",
+    "title": "Artificial Intelligence Platforms",
+    "level": "undergraduate",
+    "description": "Covers the internal components of artificial intelligence platforms (large language models, or LLMs), the data and technological systems necessary to build and deploy them, and the real-world applications, effects, and lines of philosophical inquiry around these models. Key concepts include computational knowledge representation, data and scale, computing infrastructure, opportunities and limitations posed by such models. Key threads of ethical inquiry include theory of mind, language understanding, interrogations of creativity and human relationships, and environmental justice philosophy. Provides the opportunity to learn the history of AI as situated in the history of computing and automatic translation technologies. Studies the practical capabilities and limitations of these models, explores the various contexts in which they are currently deployed, and the technological, societal, and environmental impacts of these technologies.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS1800",
+    "code": "CS 1800",
+    "title": "Discrete Structures",
+    "level": "undergraduate",
+    "description": "Introduces the mathematical structures and methods that form the foundation of computer science. Studies structures such as sets, tuples, sequences, lists, trees, and graphs. Discusses functions, relations, ordering, and equivalence relations. Examines inductive and recursive definitions of structures and functions. Discusses principles of proof such as truth tables, inductive proof, and basic logic. Also covers the counting techniques and arguments needed to estimate the size of sets, the growth of functions, and the space-time complexity of algorithms.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS2000",
+    "code": "CS 2000",
+    "title": "Introduction to Program Design and Implementation",
+    "level": "undergraduate",
+    "description": "Introduces computer science and data science to students with no prior programming experience. Starts by building programs with numbers, text, and images. Explores real, complex datasets both interactively and through coding by doing data analysis, constructing graphs, and computing interesting results. Offers students an opportunity to build a solid foundation and practice coding with a popular industrial coding language with a professional programmer\u2019s interface to the code. Covers skills needed to identify and respond to ethical challenges that arise in the program design process.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS2100",
+    "code": "CS 2100",
+    "title": "Program Design and Implementation 1",
+    "level": "undergraduate",
+    "description": "Builds on prior introductory programming experience (from inside or outside Northeastern University) to examine the fundamentals of program design and implementation. Studies design of data- and object-oriented programs including common patterns; use of data structures; and underlying principles such as abstraction, encapsulation, inheritance, and interfaces. Introduces common software engineering practices such as test-driven development, version control, development environments, and good programming habits. Students practice using these design principles by writing medium-sized applications and using data science libraries. Covers skills needed to identify and respond to ethical challenges that arise in the program design process.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS2386",
+    "code": "CS 2386",
+    "title": "Game Programming 1",
+    "level": "undergraduate",
+    "description": "Introduces the different subsystems used to create a 3D game: rendering, animation, collision, physics, audio, trigger systems, game logic, and simple game artificial intelligence. Offers students an opportunity to learn the inner workings of game engines and how to use multiple libraries such as physics and graphics libraries to develop a game, while developing proficiency in a high-level game programming language. Discusses graphics pipeline, scene management, level design, and behavior scripting.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS2484",
+    "code": "CS 2484",
+    "title": "Principles of Human-Computer Interaction",
+    "level": "undergraduate",
+    "description": "Introduces the foundational principles of human-computer interaction. Presents an overview of the field, focusing on methods for designing, prototyping, and evaluating user interfaces for computing applications. Emphasizes a human-centered design approach, exploring topics such as human capabilities and social factors that influence interface use. Covers design methods, best practices for ensuring usability and accessibility, and usability evaluation techniques.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS2535",
+    "code": "CS 2535",
+    "title": "Professional Practicum",
+    "level": "undergraduate",
+    "description": "Offers students an opportunity to expand their skills in a real-world environment as part of a team. Options may include industry-specific projects, research projects, or community projects focusing on software design, data science, and research. Students engage in a structured process of milestones and feedback cycles with peers; instructors; and, as appropriate, industry partners to refine project outcomes. May be repeated twice for a maximum of 12 semester hours.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS2700",
+    "code": "CS 2700",
+    "title": "Data Structures and Analysis",
+    "level": "undergraduate",
+    "description": "Introduces data structures and analysis. Investigates abstract data types, recursion, algorithms for searching and sorting, and basic algorithm analysis. Covers abstract data types (ADTs)including arrays, linked lists, stacks, queues, priority queues, trees, and hash tables. Demonstrates ADT operations such as insert, remove, and find. Examines the trade-offs associated with ADT choices for a given application and the trade-offs associated with array-based implementations compared to linked implementations. Offers students an opportunity to apply core concepts by implementing their own data structures and developing applications that use them.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS2800",
+    "code": "CS 2800",
+    "title": "Logic and Computation",
+    "level": "undergraduate",
+    "description": "Introduces formal logic and its connections to computer and information science. Offers an opportunity to learn to translate statements about the behavior of computer programs into logical claims and to gain the ability to prove such assertions both by hand and using automated tools. Considers approaches to proving termination, correctness, and safety for programs. Discusses notations used in logic, propositional and first order logic, logical inference, mathematical induction, and structural induction. Introduces the use of logic for modeling the range of artifacts and phenomena that arise in computer and information science.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS2963",
+    "code": "CS 2963",
+    "title": "Topics",
+    "level": "undergraduate",
+    "description": "Offers undergraduate students an opportunity to learn about timely issues, develop new skills, or explore areas of broad interest in an immersive, short-course format. Content and instructors vary by offering. May be repeated three times.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS3000",
+    "code": "CS 3000",
+    "title": "Algorithms and Data",
+    "level": "undergraduate",
+    "description": "Introduces the basic principles and techniques for the design, analysis, and implementation of efficient algorithms and data representations. Discusses asymptotic analysis and formal methods for establishing the correctness of algorithms. Considers divide-and-conquer algorithms, graph traversal algorithms, and optimization techniques. Introduces information theory and covers the fundamental structures for representing data. Examines flat and hierarchical representations, dynamic data representations, and data compression. Concludes with a discussion of the relationship of the topics in this course to complexity theory and the notion of the hardness of problems.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS3100",
+    "code": "CS 3100",
+    "title": "Program Design and Implementation 2",
+    "level": "undergraduate",
+    "description": "Builds on foundations introduced in CS 2100 to examine program design at increasing scales of complexity. Reviews abstraction, encapsulation, inheritance, and interfaces in statically typed object-oriented languages. Presents a comparative approach to software design patterns and paradigms, including object-oriented and functional programming. Offers students an opportunity to obtain a deeper understanding of the principles of program design including interface design, test-driven development, graphical design notations, reusable software components, and open-source ecosystems. Illustrates the impact of design-time decisions on software correctness including accessibility, changeability, performance, reusability, and privacy. Students collaborate throughout the semester to design and implement a large software project.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS3200",
+    "code": "CS 3200",
+    "title": "Introduction to Databases",
+    "level": "undergraduate",
+    "description": "Studies the design of a database for use in a relational database management system. The entity-relationship model and normalization are used in problems. Relational algebra and then the SQL (structured query language) are presented. Advanced topics include triggers, stored procedures, indexing, elementary query optimization, and fundamentals of concurrency and recovery. Students implement a database schema and short application programs on one or more commercial relational database management systems.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS3250",
+    "code": "CS 3250",
+    "title": "Data-Driven Product Management",
+    "level": "undergraduate",
+    "description": "Presents a variety of methodologies for gathering data in support of all phases of product management. Studies techniques for instrumentation and experimentation to reduce product risk, including abuse resistance and managing regulatory and reputational risk. Introduces emerging techniques supporting data-driven product management, emphasizing computer science-based techniques that help scale data collection and analysis. Builds analytical competency through a rigorous grounding in data collection and analysis methodology, case studies, and experiential learning with technology companies. Offers students an opportunity to learn how to identify the appropriate method(s) for a given phase and context, reduce bias in data collection, and to confirm and contextualize methodological knowledge by partnering with technology companies to develop data-driven product recommendations.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS3386",
+    "code": "CS 3386",
+    "title": "Game Programming 2",
+    "level": "undergraduate",
+    "description": "Covers advanced concepts and techniques for developing high-performance, professional-quality 3D games using a modern game engine such as Unity3D. Building on foundational game programming skills, provides an opportunity to dive deeper into topics such as advanced physics systems, dynamic asset management, game data storage solutions, networking architectures and APIs for multiplayer games, advanced rendering techniques, and performance optimization. Offers opportunity to implement advanced game mechanics, persistent data storage, integrate telemetry for player analytics, and develop custom tools to streamline game development workflows. Presents skills necessary to tackle complex game development challenges and deliver polished, optimized games for various platforms.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS3484",
+    "code": "CS 3484",
+    "title": "GUI Programming",
+    "level": "undergraduate",
+    "description": "Focuses on the implementation of usable graphical user interfaces using object-oriented design principles. Demonstrates how to build interactive and responsive applications while focusing on the usability of GUIs. Covers fundamental concepts of GUI programming including event-driven programming, layout management, and state handling. Demonstrates how to develop proficiency in a modern GUI framework.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS3520",
+    "code": "CS 3520",
+    "title": "Programming in C++",
+    "level": "undergraduate",
+    "description": "Examines how to program in C++ in a robust and safe manner. Reviews basics, including scoping, typing, and primitive data structures. Discusses data types (primitive, array, structure, class, string); addressing/parameter mechanisms (value, pointer, reference); stacks; queues; linked lists; binary trees; hash tables; and the design of classes and class inheritance, emphasizing single inheritance. Considers the instantiation of objects, the trade-offs of stack vs. heap allocation, and the design of constructors and destructors. Emphasizes the need for a strategy for dynamic memory management. Addresses function and operator overloading; templates, the Standard Template Library (STL), and the STL components (containers, generic algorithms, iterators, adaptors, allocators, function objects); streams; exception handling; and system calls for processes and threads.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS3620",
+    "code": "CS 3620",
+    "title": "Building Extensible Systems",
+    "level": "undergraduate",
+    "description": "Deals with the design of extensible software systems, which enable clients to add functionality both statically as well as dynamically. Examples of such systems are operating systems, game servers, and Web browsers. Describes the classic systems built on C-like languages with unsafe, manual memory control and the more recent systems built on Java-like languages with safe, automated memory management. Introduces the Rust programming language, which combines the efficiency of C with safe manual memory control via type specifications and compiler constraints. Offers students an opportunity to build systems using all three settings but focuses on the Rust approach. Students also have an opportunity to evaluate their work via essays and memos.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS3650",
+    "code": "CS 3650",
+    "title": "Computer Systems",
+    "level": "undergraduate",
+    "description": "Introduces the basic design of computing systems, computer operating systems, and assembly language using a RISC architecture. Describes caches and virtual memory. Covers the interface between assembly language and high-level languages, including call frames and pointers. Covers the use of system calls and systems programming to show the interaction with the operating system. Covers the basic structures of an operating system, including application interfaces, processes, threads, synchronization, interprocess communication, deadlock, memory management, file systems, and input/output control.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS3700",
+    "code": "CS 3700",
+    "title": "Networks and Distributed Systems",
+    "level": "undergraduate",
+    "description": "Introduces the fundamentals of computer networks, including network architectures, network topologies, network protocols, layering concepts (for example, ISO/OSI, TCP/IP reference models), communication paradigms (point-to-point vs. multicast/broadcast, connectionless vs. connection oriented), and networking APIs (sockets). Also covers the construction of distributed programs, with an emphasis on high-level protocols and distributed state sharing. Topics include design patterns, transactions, performance trade-offs, security implications, and reliability. Uses examples from real networks (TCP/IP, Ethernet, 802.11) and distributed systems (Web, BitTorrent, DNS) to reinforce concepts.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS3800",
+    "code": "CS 3800",
+    "title": "Theory of Computation",
+    "level": "undergraduate",
+    "description": "Introduces the theory behind computers and computing aimed at answering the question, \u201cWhat are the capabilities and limitations of computers?\u201d Covers automata theory, computability, and complexity. The automata theory portion includes finite automata, regular expressions, nondeterminism, nonregular languages, context-free languages, pushdown automata, and noncontext-free languages. The computability portion includes Turing machines, the Church-Turing thesis, decidable languages, and the Halting theorem. The complexity portion includes big-O and small-o notation, the classes P and NP, the P vs. NP question, and NP-completeness.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4050",
+    "code": "CS 4050",
+    "title": "Artificial Intelligence and Society",
+    "level": "undergraduate",
+    "description": "Examines the societal impact of artificial intelligence technologies and prominent strategies for aligning these impacts with social and ethical values. Offers multidisciplinary readings to provide conceptual lenses for understanding these technologies in their contexts of use.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4097",
+    "code": "CS 4097",
+    "title": "Mixed Reality",
+    "level": "undergraduate",
+    "description": "Seeks to provide a strong foundation in the fundamentals of virtual and augmented reality, broadly defined as mixed reality (XR). These technologies have recently witnessed a resurgence of interest. Offers students an opportunity to obtain hands-on experience developing XR applications by diving into this burgeoning area of research and practice in computer science. Synthesizes theoretical and practice knowledge from various disciplines, including computer graphics, 3D interfaces, human-computer interaction, tracking systems, and perceptual psychology.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4100",
+    "code": "CS 4100",
+    "title": "Principles of Artificial Intelligence",
+    "level": "undergraduate",
+    "description": "Introduces the fundamental problems, theories, and algorithms of the artificial intelligence field. Explores the full breadth of the field, from classical methods to modern, datacentric approaches. Highlights the applications of logic, probability, and continuous mathematics to represent and solve problems in the artificial intelligence domain such as heuristic search, decision making under uncertainty, and machine learning. Includes written and programming assignments. Offers students an opportunity to apply concepts and algorithms from the course to artificial intelligence problems.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4120",
+    "code": "CS 4120",
+    "title": "Natural Language Processing",
+    "level": "undergraduate",
+    "description": "Introduces the computational modeling of human language; the ongoing effort to create computer programs that can communicate with people in natural language; and current applications of the natural language field, such as automated document classification, intelligent query processing, and information extraction. Topics include computational models of grammar and automatic parsing, statistical language models and the analysis of large text corpora, natural language semantics and programs that understand language, models of discourse structure, and language use by intelligent agents. Course work includes formal and mathematical analysis of language models and implementation of working programs that analyze and interpret natural language text.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4130",
+    "code": "CS 4130",
+    "title": "Engineering LLM-Integrated Systems",
+    "level": "undergraduate",
+    "description": "Studies the software engineering foundations for systems that integrate large language models (LLMs). Examines how LLM-integrated systems turn natural language instructions into actions. Offers opportunities to build systems with natural and fluid interfaces, integrate them with existing software, rigorously test their behavior, and understand their failure modes and limitations.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4150",
+    "code": "CS 4150",
+    "title": "Game Artificial Intelligence",
+    "level": "undergraduate",
+    "description": "Offers an overview of classical and modern approaches to artificial intelligence in digital games. Focuses on the creation of believable agents and environments with the goal of providing a fun and engaging experience to a player. Covers player modeling, procedural content generation, behavior trees, interactive narrative, decision-making systems, cognitive modeling, and path planning. Explores different approaches for behavior generation, including learning and rule-based systems. Requires students to complete several individual assignments in these areas to apply the concepts covered in class. Students choose a group final project to explore one aspect of artificial intelligence for games in further depth. Offers students an opportunity to learn team management and communication. Students who do not meet course prerequisites may seek permission of instructor.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4160",
+    "code": "CS 4160",
+    "title": "AI Policy: Machine Learning, Markets, and Morals",
+    "level": "undergraduate",
+    "description": "Bridges the technical foundations of AI ethics with the emerging landscape of AI policy and regulation. Offers students an opportunity to develop critical intellectual capacities to understand and address ethical and policy challenges in AI development and deployment. Explores multidisciplinary concepts ranging from statistical learning theories and fairness metrics to regulatory frameworks; value-sensitive design; and sectoral policy implications across healthcare, education, labor markets, and democratic institutions.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4180",
+    "code": "CS 4180",
+    "title": "Reinforcement Learning",
+    "level": "undergraduate",
+    "description": "Introduces reinforcement learning and the Markov decision process (MDP) framework. Covers methods for planning and learning in MDPs such as dynamic programming, model-based methods, and model-free methods. Examines commonly used representations including deep-learning representations. Students are expected to have a working knowledge of probability, to complete programming assignments, and to complete a course project that applies some form of reinforcement learning to a problem of interest.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4220",
+    "code": "CS 4220",
+    "title": "Information Retrieval",
+    "level": "undergraduate",
+    "description": "Introduces information retrieval (IR) systems and different approaches to IR. Topics covered include evaluation of IR systems; retrieval, language, and indexing models; file organization; compression; relevance feedback; clustering; distributed retrieval and metasearch; probabilistic approaches to IR; Web retrieval; filtering, collaborative filtering, and recommendation systems; cross-language IR; multimedia IR; and machine learning for IR.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4300",
+    "code": "CS 4300",
+    "title": "Computer Graphics",
+    "level": "undergraduate",
+    "description": "Charts a path through every major aspect of computer graphics with varying degrees of emphasis. Discusses hardware issues: size and speed; lines, polygons, and regions; modeling, or objects and their relations; viewing, or what can be seen (visibility and perspective); rendering, or how it looks (properties of surfaces, light, and color); transformations, or moving, placing, distorting, and animating and interaction, or drawing, selecting, and transforming.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4360",
+    "code": "CS 4360",
+    "title": "Non-Interactive Computer Graphics",
+    "level": "undergraduate",
+    "description": "Introduces computer graphics algorithms and concepts primarily focusing on offline rendering techniques. Consists of a lecture component and in-class laboratory to study common image synthesis algorithms and techniques to generate images used in games and 3D animated movies. Culminates with a final project in which students complete in groups or individually a renderer for generating high quality images. Students with an interest in a career as a graphics, rendering, or high performance computer engineer may consider taking this course.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4400",
+    "code": "CS 4400",
+    "title": "Programming Languages",
+    "level": "undergraduate",
+    "description": "Introduces a systematic approach to understanding the behavior of programming languages. Covers interpreters; static and dynamic scope; environments; binding and assignment; functions and recursion; parameter-passing and method dispatch; objects, classes, inheritance, and polymorphism; type rules and type checking; and concurrency.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4410",
+    "code": "CS 4410",
+    "title": "Compilers",
+    "level": "undergraduate",
+    "description": "Studies the construction of compilers and integrates material from earlier courses on programming languages, automata theory, computer architecture, and software design. Examines syntax trees; static semantics; type checking; typical machine architectures and their software structures; code generation; lexical analysis; and parsing techniques. Uses a hands-on approach with a substantial term project.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4500",
+    "code": "CS 4500",
+    "title": "Software Development",
+    "level": "undergraduate",
+    "description": "Considers software development as a systematic process involving specification, design, documentation, implementation, testing, and maintenance. Examines software process models; methods for software specification; modularity, abstraction, and software reuse; and issues of software quality. Students, possibly working in groups, design, document, implement, test, and modify software projects.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4520",
+    "code": "CS 4520",
+    "title": "Mobile Application Development",
+    "level": "undergraduate",
+    "description": "Focuses on mobile application development on a mobile phone or related platform. Discusses memory management; user interface building, including both MVC principles and specific tools; touch events; data handling, including core data, SQL, XML, and JSON; network techniques and URL loading; and, finally, specifics such as GPS and motion sensing that may be dependent on the particular mobile platform. Students are expected to work on a project that produces a professional-quality mobile application. The instructor chooses a modern mobile platform to be used in the course.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4530",
+    "code": "CS 4530",
+    "title": "Fundamentals of Software Engineering",
+    "level": "undergraduate",
+    "description": "Covers the fundamentals of software engineering, including software development life cycle models (e.g., waterfall, spiral,agile); requirements analysis; user-centered design; software design principles and patterns; testing (functional testing, structural testing, testing strategies); code refactoring and debugging; software architecture and design; and integration and deployment. Includes a course project in which some of the software engineering methods (from requirements analysis to testing) are applied in a team-based setting.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4535",
+    "code": "CS 4535",
+    "title": "Professional Practicum Capstone",
+    "level": "undergraduate",
+    "description": "Offers students an opportunity to expand skills in real-world application development and team collaboration within an experiential learning structure. Involves students in industry-specific projects designed to integrate into an industry partner\u2019s intellectual property portfolio. Projects focus on software design and development and also include written components that align with the partner\u2019s standards and reference relevant prior work. Students engage in a structured process of milestones and feedback cycles with peers; instructors; and, as appropriate, industry partners to refine project outcomes.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4550",
+    "code": "CS 4550",
+    "title": "Web Development",
+    "level": "undergraduate",
+    "description": "Discusses Web development for sites that are dynamic, data driven, and interactive. Focuses on the software development issues of integrating multiple languages, assorted data technologies, and Web interaction. Considers ASP.NET, C#, HTTP, HTML, CSS, XML, XSLT, JavaScript, AJAX, RSS/Atom, SQL, and Web services. Requires each student to deploy individually designed Web experiments that illustrate the Web technologies and at least one major integrative Web site project. Students may work as a team with the permission of the instructor. Each student or team must also create extensive documentation of their goals, plans, design decisions, accomplishments, and user guidelines. All source files must be open and be automatically served by a sources server.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4610",
+    "code": "CS 4610",
+    "title": "Robotics",
+    "level": "undergraduate",
+    "description": "Introduces students to core concepts in robotics from a computational perspective. Explores the basics of robot system architecture, 3D kinematics, and motion planning. Presents applications to mobile robotics and robotic manipulation. Advanced topics may include robot control, robot estimation, robot perception, robot learning, and human-robot interaction. Includes programming assignments. Presents opportunities to apply concepts and algorithms from the course to robotics problems.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4700",
+    "code": "CS 4700",
+    "title": "Network Fundamentals",
+    "level": "undergraduate",
+    "description": "Introduces the fundamental concepts of network protocols and network architectures. Presents the different harmonizing functions needed for the communication and effective operation of computer networks. Provides in-depth coverage of data link control, medium access control, routing, end-to-end transport protocols, congestion and flow control, multicasting, naming, auto configuration, quality of service, and network management. Studies the abstract mechanisms and algorithms as implemented in real-world Internet protocols. Also covers the most common application protocols (e-mail, Web, and ftp).",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4730",
+    "code": "CS 4730",
+    "title": "Distributed Systems",
+    "level": "undergraduate",
+    "description": "Introduces distributed systems, covering fundamental concepts and showing how they are applied to build reliable distributed services. Examines several existing distributed applications, such as file systems, databases, lock services, digital currencies, smart contracts, and machine learning, and how these applications must coordinate to function and overcome failures, network partitions, or compromised parties. Distributed systems, such as databases, cloud services, and blockchains, are omnipresent in the services and applications that serve society on a daily basis.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4805",
+    "code": "CS 4805",
+    "title": "Fundamentals of Complexity Theory",
+    "level": "undergraduate",
+    "description": "Reviews basic material such as automata, Turing machines, (un)decidability, time complexity, P vs. NP, and NP-completeness. Studies core topics in computational complexity, including time and space complexity, polynomial hierarchy, circuit complexity, probabilistic computation, interactive proofs, and hardness of approximation. Optional topics may include G\u00f6del's incompleteness theorem, Kolgomorov complexity, cryptography, quantum computing, communication complexity, lower bounds, or pseudorandomness.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4810",
+    "code": "CS 4810",
+    "title": "Advanced Algorithms",
+    "level": "undergraduate",
+    "description": "Builds on CS 3000. Presents an advanced study of computer algorithms. Covers basic algorithmic paradigms (e.g., greedy, divide-and-conquer, and dynamic programming); graph algorithms; optimization; computational Intractability (e.g., NP-completeness, PSPACE-completeness); randomized algorithms; and approximation algorithms.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4820",
+    "code": "CS 4820",
+    "title": "Computer-Aided Reasoning",
+    "level": "undergraduate",
+    "description": "Covers fundamental concepts, techniques, and algorithms in computer-aided reasoning, including propositional logic, variants of the DPLL algorithm for satisfiability checking, first-order logic, unification, tableaux, resolution, Horn clauses, congruence closure, rewriting, Knuth-Bendix completion, decision procedures, Satisfiability Modulo Theories, recursion, induction, termination, Presburger arithmetic, quantifier elimination, and interactive theorem proving. Offers students an opportunity to develop and implement a reasoning engine in a sequence of projects over the course of the semester. Also covers how to formalize and reason about computational systems using a modern interactive theorem prover.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4850",
+    "code": "CS 4850",
+    "title": "Building Game Engines",
+    "level": "undergraduate",
+    "description": "Discusses the components of game engines and strategies for their software implementation. Includes graphics management algorithms (animation, scene graph, level of detail); basic artificial intelligence algorithms (search, decision making, sensing); and related algorithmic issues (networking, threading, input processing). Explores the use of data-driven software design. Offers students an opportunity to use a rendering engine and to build and integrate several software components to create a complete game engine. Requires students to work on several individual assignments to apply the algorithms and then develop a project in a team. Offers students an opportunity to learn team/project management; work division; team communication; and the software development cycle of implementation, testing, critique, and further iteration. Students who do not meet course prerequisites may seek permission of instructor.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS4973",
+    "code": "CS 4973",
+    "title": "Topics in Computer Science",
+    "level": "undergraduate",
+    "description": "Offers a lecture course in computer science on a topic not regularly taught in a formal course. Topics may vary from offering to offering. May be repeated up to three times.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5001",
+    "code": "CS 5001",
+    "title": "Intensive Foundations of Computer Science",
+    "level": "graduate",
+    "description": "Introduces systematic problem solving through programming. Offers students an opportunity to learn how to analyze a problem, how to divide and organize the problem into appropriate components, how to describe the problem in a computer language, how to analyze and understand the behavior of their programs, and how to test that their programs are working correctly. Additionally, introduces a method of program design called object-oriented programming and various ways to organize data, including a discussion of their advantages and disadvantages. To practice the course concepts, students undertake assignments ranging from small, highly specified programming tasks to larger open-ended problems where students design and code their own solutions.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5002",
+    "code": "CS 5002",
+    "title": "Discrete Structures",
+    "level": "graduate",
+    "description": "Introduces the mathematical structures and methods that form the foundation of computer science. Studies structures such as sets, tuples, sequences, lists, trees, and graphs. Discusses functions, relations, ordering, and equivalence relations. Examines inductive and recursive definitions of structures and functions. Covers principles of proof such as truth tables, inductive proof, and basic logic and the counting techniques and arguments needed to estimate the size of sets, the growth of functions, and the space-time complexity of algorithms. Also, discusses data structures such as arrays, stacks, queues, lists, and the algorithms that manipulate them.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5004",
+    "code": "CS 5004",
+    "title": "Object-Oriented Design",
+    "level": "graduate",
+    "description": "Presents a comparative approach to object-oriented programming and design. Discusses the concepts of object, class, metaclass, message, method, inheritance, and genericity. Reviews forms of polymorphism in object-oriented languages. Contrasts the use of inheritance and composition as dual techniques for software reuse\u2014forwarding vs. delegation and subclassing vs. subtyping. Offers students an opportunity to obtain a deeper understanding of the principles of object-oriented programming and design, including software components, object-oriented design patterns, and the use of graphical design notations such as UML (unified modeling language). Illustrates basic concepts in object-oriented design with case studies in application frameworks and by writing programs in Java.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5008",
+    "code": "CS 5008",
+    "title": "Data Structures, Algorithms, and Their Applications within Computer Systems",
+    "level": "graduate",
+    "description": "Presents an integrated approach to the study of data structures, algorithms, and their application within systems topics. Introduces a variety of fundamental algorithmic techniques (divide-and-conquer, dynamic programming, graph algorithms) and systems topics (models of computation, computer architecture, compilation, system software, networking). Demonstrates the integration of topics through programming assignments in the C language that implement fundamental data structures (lists, queues, trees, maps, graphs) and algorithms as they are applied in computer systems. Additional breadth topics include programming applications that expose students to primitives of different subsystems using threads and sockets.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5010",
+    "code": "CS 5010",
+    "title": "Programming Design Paradigm",
+    "level": "graduate",
+    "description": "Introduces modern program design paradigms. Starts with functional program design, introducing the notion of a design recipe. The latter consists of two parts: a task organization (ranging from the description of data to the creation of a test suite) and a data-oriented approach to the organization of programs (ranging from atomic data to self-referential data definitions and functions as data). The course then progresses to object-oriented design, explaining how it generalizes and contrasts with functional design. In addition to studying program design, students also have an opportunity to practice pair-programming and public code review techniques, as found in industry today.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5047",
+    "code": "CS 5047",
+    "title": "Exploring AI Trends and Tools",
+    "level": "graduate",
+    "description": "Explores key ideas in artificial intelligence while delving into trending developments in the field. Examines AI tools and frameworks to enable collaboration effectively and efficiently across technical and nontechnical stakeholders. Analyzes topics such as AI-enabled perception, representation, reasoning, and learning as contextualized by societal impact. Offers students an opportunity to obtain the knowledge and skills necessary to confidently navigate the ever-evolving landscape of AI.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5097",
+    "code": "CS 5097",
+    "title": "Mixed Reality",
+    "level": "graduate",
+    "description": "Seeks to provide a strong foundation in the fundamentals of virtual and augmented reality, broadly defined as mixed reality (XR), and hands-on experience developing XR applications. Offers students an opportunity to dive into this burgeoning area of research and practice in computer science. Given the complex nature of XR environments, this course synthesizes theoretical and practice knowledge from various disciplines, including computer graphics, 3D interfaces, human-computer interaction, tracking systems, and perceptual psychology (to name a few). XR technologies have recently witnessed a resurgence of interest.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5100",
+    "code": "CS 5100",
+    "title": "Foundations of Artificial Intelligence",
+    "level": "graduate",
+    "description": "Introduces the fundamental problems, theories, and algorithms of the artificial intelligence field. Topics include heuristic search and game trees, knowledge representation using predicate calculus, automated deduction and its applications, problem solving and planning, and introduction to machine learning. Required course work includes the creation of working programs that solve problems, reason logically, and/or improve their own performance using techniques presented in the course.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5130",
+    "code": "CS 5130",
+    "title": "Applied Programming and Data Processing for AI",
+    "level": "graduate",
+    "description": "Presents an in-depth exploration of programming paradigms, mathematical foundations, and computational techniques essential for scientific computing and data-driven applications. Integrates linear algebra, Python programming principles, algorithmic design, and data science methodologies to offer students an opportunity to develop the technical expertise necessary for handling complex numerical computations and large-scale data processing. Strongly emphasizes Pythonic programming, object-oriented and functional programming, data preprocessing, visualization, and numerical stability, with the aim of developing the skills needed to write clean, efficient, and maintainable code for scientific and engineering applications.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5150",
+    "code": "CS 5150",
+    "title": "Game Artificial Intelligence",
+    "level": "graduate",
+    "description": "Offers an overview of classical and modern approaches to artificial intelligence in digital games. Focuses on the creation of believable agents and environments with the goal of providing a fun and engaging experience to a player. Covers player modeling, procedural content generation, behavior trees, interactive narrative, decision-making systems, cognitive modeling, and path planning. Explores different approaches for behavior generation, including learning and rule-based systems. Requires students to complete several individual assignments in these areas to apply the concepts covered in class. Students choose a group final project, which requires a report, to explore one aspect of artificial intelligence for games in further depth. Offers students an opportunity to learn team management and communication. Requires knowledge of algorithms and experience with object-oriented design or functional programming.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5170",
+    "code": "CS 5170",
+    "title": "Artificial Intelligence for Human-Computer Interaction",
+    "level": "graduate",
+    "description": "Offers an overview of the wide range of AI techniques that exploit knowledge of the domain and humans to facilitate interaction between humans and systems, mediate human-human interaction, leverage humans to improve system performance, and promote beneficial outcomes at the social and individual level. Topics can include AI/human computation, plan and activity recognition, smart sensing/homes, active learning, preference elicitation, intelligent/adaptive user interfaces, and mixed human-agent simulations. Studies how to design and develop intelligent interaction technologies while also critically assessing their social and ethical impact.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5180",
+    "code": "CS 5180",
+    "title": "Reinforcement Learning and Sequential Decision Making",
+    "level": "graduate",
+    "description": "Introduces reinforcement learning and the underlying computational frameworks and the Markov decision process framework. Covers a variety of reinforcement learning algorithms, including model-based, model-free, value function, policy gradient, actor-critic, and Monte Carlo methods. Examines commonly used representations including deep learning representations and approaches to partially observable problems. Students are expected to have a working knowledge of probability and linear algebra, to complete programming assignments, and to complete a course project that applies some form of reinforcement learning to a problem of interest.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5200",
+    "code": "CS 5200",
+    "title": "Database Management Systems",
+    "level": "graduate",
+    "description": "Introduces relational database management systems as a class of software systems. Prepares students to be sophisticated users of database management systems. Covers design theory, query language, and performance/tuning issues. Topics include relational algebra, SQL, stored procedures, user-defined functions, cursors, embedded SQL programs, client-server interfaces, entity-relationship diagrams, normalization, B-trees, concurrency, transactions, database security, constraints, object-relational DBMSs, and specialized engines such as spatial, text, XML conversion, and time series. Includes exercises using a commercial relational or object-relational database management system.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5250",
+    "code": "CS 5250",
+    "title": "Data Visualization with Web Technologies",
+    "level": "graduate",
+    "description": "Introduces techniques and web technologies for visually communicating insights derived from data. Focuses on developing apps using open-source libraries to explore and actively manipulate data through interactive data visualizations. Critical discussion of case studies motivates experiments with a variety of technologies and techniques. Includes interactive charts, web maps, and algorithm visualization and emphasizes practical, real-world solutions.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5310",
+    "code": "CS 5310",
+    "title": "Computer Graphics",
+    "level": "graduate",
+    "description": "Introduces the fundamentals of two-dimensional and three-dimensional computer graphics, with an emphasis on approaches for obtaining realistic images. Covers two-dimensional algorithms for drawing lines and curves, anti-aliasing, filling, and clipping. Studies rendering of three-dimensional scenes composed of spheres, polygons, quadric surfaces, and bi-cubic surfaces using ray-tracing and radiosity. Includes techniques for adding texture to surfaces using texture and bump maps, noise, and turbulence. Requires knowledge of linear algebra.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5330",
+    "code": "CS 5330",
+    "title": "Pattern Recognition and Computer Vision",
+    "level": "graduate",
+    "description": "Introduces fundamental techniques for low-level and high-level computer vision. Examines image formation, early processing, boundary detection, image segmentation, texture analysis, shape from shading, photometric stereo, motion analysis via optic flow, object modeling, shape description, and object recognition (classification). Discusses models of human vision (gestalt effects, texture perception, subjective contours, visual illusions, apparent motion, mental rotations, and cyclopean vision). Requires knowledge of linear algebra.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5335",
+    "code": "CS 5335",
+    "title": "Robotic Science and Systems",
+    "level": "graduate",
+    "description": "Introduces autonomous mobile robots with a focus on algorithms and software development, including closed-loop control, robot software architecture, wheeled locomotion and navigation, tactile and basic visual sensing, obstacle detection and avoidance, and grasping and manipulation of objects. Offers students an opportunity to progressively construct mobile robots from a predesigned electromechanical kit. The robots are controlled wirelessly by software of the students\u2019 own design, built within a provided robotics software framework. Culminates in a project that connects the algorithms and hardware developed in the course with a selected topic in the current robotics research literature.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5340",
+    "code": "CS 5340",
+    "title": "Computer/Human Interaction",
+    "level": "graduate",
+    "description": "Covers the principles of human-computer interaction and the design and evaluation of user interfaces. Topics include an overview of human information processing subsystems (perception, memory, attention, and problem solving); how the properties of these systems affect the design of user interfaces; the principles, guidelines, and specification languages for designing good user interfaces, with emphasis on tool kits and libraries of standard graphical user interface objects; and a variety of interface evaluation methodologies that can be used to measure the usability of software. Other topics may include World Wide Web design principles and tools, computer-supported cooperative work, multimodal and \u201cnext generation\u201d interfaces, speech and natural language interfaces, and virtual reality interfaces. Course work includes both the creation and implementation of original user interface designs, and the evaluation of user interfaces created by others. Requires knowledge of C programming language/UNIX.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5345",
+    "code": "CS 5345",
+    "title": "Interactive Prototyping",
+    "level": "graduate",
+    "description": "Focuses on the prototyping and implementation of usable graphical user interfaces using human-centered design principles. Covers fundamental concepts of user interface programming including event-driven programming, layout management, and state handling. Explores design patterns and usability principles through the design, prototyping, and implementation of modern user interfaces. Offers students an opportunity to build interactive and responsive applications while emphasizing usability.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5347",
+    "code": "CS 5347",
+    "title": "Understanding Users",
+    "level": "graduate",
+    "description": "Introduces basic and advanced frameworks and methodological tools for understanding and accounting for the characteristics, needs, and attitudes of individual users and user groups, ranging from traditional mental models to cutting-edge folk theorization approaches. Covers both how to understand users and how to account for how users themselves understand and adapt to systems from both a system design and sociotechnical system critique perspective. Explores and problematizes the idea of the \u201cuser\u201d as compared to alternate approaches such as embedded community/cultural context and post-userism.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5350",
+    "code": "CS 5350",
+    "title": "Computational Geometry",
+    "level": "graduate",
+    "description": "Surveys practical techniques for representing geometric objects in two and three dimensions, for computing their motions and interactions, and for human interfaces to manipulate them. These techniques are useful not only in graphics but also in robotics, computer vision, game design, geographic information systems, computer-aided design and manufacturing, spatial reasoning and planning, physical simulation, biomechanics, and the implementation of many types of human-computer interface. Requires undergraduate background in algorithms.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5400",
+    "code": "CS 5400",
+    "title": "Principles of Programming Language",
+    "level": "graduate",
+    "description": "Studies the basic components of programming languages, specification of syntax and semantics, and description and implementation of programming language features. Discusses examples from a variety of languages.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5500",
+    "code": "CS 5500",
+    "title": "Foundations of Software Engineering",
+    "level": "graduate",
+    "description": "Covers the foundations of software engineering, including software development life cycle models (e.g., waterfall, spiral, agile); requirements analysis; user-centered design; software design principles and patterns; testing (functional testing, structural testing, testing strategies); code refactoring and debugging; software architecture and design; and integration and deployment. Includes a course project where some of the software engineering methods (from requirements analysis to testing) are applied in a team-based setting. Requires admission to MS program or completion of all transition courses.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5520",
+    "code": "CS 5520",
+    "title": "Mobile Application Development",
+    "level": "graduate",
+    "description": "Focuses on mobile application development on a mobile phone or related platform. Discusses memory management; user interface building, including both MVC principles and specific tools; touch events; data handling, including core data, SQL, XML, and JSON; network techniques and URL loading; and, finally, specifics such as GPS and motion sensing that may be dependent on the particular mobile platform. Students are expected to work on a project that produces a professional-quality mobile application and to demonstrate the application that they have developed. The instructor chooses a modern mobile platform to be used in the course.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5540",
+    "code": "CS 5540",
+    "title": "Game Programming",
+    "level": "graduate",
+    "description": "Covers the skills needed to develop easily scalable and modifiable scripts that can be used to implement various game mechanics common to most game genres. Programming is an integral part of the digital game design and development life cycle. Designed as a foundational game programming course covering numerous aspects of game programming. At least one semester of programming experience in a high-level language is required.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5600",
+    "code": "CS 5600",
+    "title": "Computer Systems",
+    "level": "graduate",
+    "description": "Studies the structure, components, design, implementation, and internal operation of computer systems, focusing mainly on the operating system level. Reviews computer hardware and architecture including the arithmetic and logic unit, and the control unit. Covers current operating system components and construction techniques including the memory and memory controller, I/O device management, device drivers, memory management, file system structures, and the user interface. Introduces distributed operating systems. Discusses issues arising from concurrency and distribution, such as scheduling of concurrent processes, interprocess communication and synchronization, resource sharing and allocation, and deadlock management and resolution. Includes examples from real operating systems. Exposes students to the system concepts through programming exercises. Requires admission to MS program or completion of all transition courses.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5610",
+    "code": "CS 5610",
+    "title": "Web Development",
+    "level": "graduate",
+    "description": "Discusses Web development for sites that are dynamic, data driven, and interactive. Focuses on the software development issues of integrating multiple languages, assorted data technologies, and Web interaction. Considers ASP.NET, C#, HTTP, HTML, CSS, XML, XSLT, JavaScript, AJAX, RSS/Atom, SQL, and Web services. Each student must deploy individually designed Web experiments that illustrate the Web technologies and at least one major integrative Web site project. Students may work in teams with the permission of the instructor. Each student or team must also create extensive documentation of their goals, plans, design decisions, accomplishments, and user guidelines. All source files must be open and be automatically served by a sources server.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5700",
+    "code": "CS 5700",
+    "title": "Fundamentals of Computer Networking",
+    "level": "graduate",
+    "description": "Studies network protocols, focusing on modeling and analysis, and architectures. Introduces modeling concepts, emphasizing queuing theory, including Little\u2019s theorem, M/M/1, M/M/m, M/D/1, and M/G/1 queuing systems. Discusses performance evaluation of computer networks including performance metrics, evaluation tools and methodology, simulation techniques, and limitations. Presents the different harmonizing functions needed for communication and efficient operation of computer networks and discusses examples of Ethernet, FDDI, and wireless networks. Covers link layer protocols including HDLC, PPP, and SLIP; packet framing; spanning tree and learning bridges, error detection techniques, and automatic repeat request algorithms; sliding window and reliable/ordered services; and queuing disciplines including FQ and WFQ. Introduces flow control schemes, such as window flow control and leaky bucket rate control schemes, and discusses congestion control and fairness. Requires knowledge of probability theory.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5800",
+    "code": "CS 5800",
+    "title": "Algorithms",
+    "level": "graduate",
+    "description": "Presents the mathematical techniques used for the design and analysis of computer algorithms. Focuses on algorithmic design paradigms and techniques for analyzing the correctness, time, and space complexity of algorithms. Topics may include asymptotic notation, recurrences, loop invariants, Hoare triples, sorting and searching, advanced data structures, lower bounds, hashing, greedy algorithms, dynamic programming, graph algorithms, and NP-completeness.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5850",
+    "code": "CS 5850",
+    "title": "Building Game Engines",
+    "level": "graduate",
+    "description": "Discusses the components of game engines and strategies for their software implementation. Includes graphics management algorithms (animation, scene graph, level of detail); basic artificial intelligence algorithms (search, decision making, sensing); and related algorithmic issues (networking, threading, input processing). Explores the use of data-driven software design. Offers students an opportunity to use a rendering engine and to build and integrate several software components to create a complete game engine. Requires students to work on individual assignments and then develop a project in a team, which requires a report. Offers students an opportunity to learn team/project management; work division; team communication; and the software development cycle of implementation, testing, critique, and further iteration. Requires knowledge of computer graphics, differential calculus, operating systems concepts, and algorithms.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5963",
+    "code": "CS 5963",
+    "title": "Topics",
+    "level": "graduate",
+    "description": "Offers students an opportunity to learn about timely issues, develop new skills, or explore areas of broad interest in an immersive, short-course format. Content and instructors vary by offering. May be repeated once for a maximum of 8 semester hours.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5964",
+    "code": "CS 5964",
+    "title": "Projects for Professionals",
+    "level": "graduate",
+    "description": "Offers students an applied project setting in which to apply their curricular learning. Working with a sponsor, students refine an applied research topic, perform research, develop recommendations that are shared with a partner sponsor, and create a plan for implementing their recommendations. Seeks to benefit students with a curriculum that supports the development of key business communication skills, project and client management skills, and frameworks for business analysis. Offers students an opportunity to learn from sponsor feedback, review 'lessons learned,' and incorporate suggestions from this review to improve and further develop their career development and professional plan. May be repeated twice.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS5965",
+    "code": "CS 5965",
+    "title": "Engaging with Industry Partners for Rising Professionals",
+    "level": "graduate",
+    "description": "Offers students an enhanced applied project setting in which to apply their curricular learning. Working with a partner sponsor, students refine an applied research topic, perform research, develop recommendations that are shared with the partner sponsor, and create a plan for implementing their recommendations. Curriculum supports students as they develop key business communication skills, project and client management skills, and frameworks for business analysis. Offers students an opportunity to learn from sponsor feedback, review lessons learned, and incorporate suggestions to improve and further hone their career development and professional plan. Career development opportunities through skill-building workshops, panels, and interview preparation are available. Partner-student interactions, including a culminating project presentation, allow partners to assess student potential for co-op, internship, or other employment opportunities with the partner. May be repeated two times.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS6120",
+    "code": "CS 6120",
+    "title": "Natural Language Processing",
+    "level": "graduate",
+    "description": "Provides an introduction to the computational modeling of human language, the ongoing effort to create computer programs that can communicate with people in natural language, and current applications of the natural language field, such as automated document classification, intelligent query processing, and information extraction. Topics include computational models of grammar and automatic parsing, statistical language models and the analysis of large text corpuses, natural language semantics and programs that understand language, models of discourse structure, and language use by intelligent agents. Course work includes formal and mathematical analysis of language models, and implementation of working programs that analyze and interpret natural language text.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS6130",
+    "code": "CS 6130",
+    "title": "Affective Computing",
+    "level": "graduate",
+    "description": "Studies affective computing\u2014computing that relates to, arises from, or influences emotions. Offers an overview of the theory of human emotion (how it arises from and influences cognition, the body, and the social environment) and computational techniques for modeling human emotion processes as well as for recognizing and synthesizing emotional behavior. Discusses how these can be applied to application design. Offers students an opportunity to gain a strong background in the theory and practice of human-centered computing as it relates to games, immersive environments, and pedagogical applications. Brings together students from different disciplines to work together and learn from each other. CS 6130 and PSYC 6130 are cross-listed.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS6140",
+    "code": "CS 6140",
+    "title": "Machine Learning",
+    "level": "graduate",
+    "description": "Provides a broad look at a variety of techniques used in machine learning and data mining, and also examines issues associated with their use. Topics include algorithms for supervised learning including decision tree induction, artificial neural networks, instance-based learning, probabilistic methods, and support vector machines; unsupervised learning; and reinforcement learning. Also covers computational learning theory and other methods for analyzing and measuring the performance of learning algorithms. Course work includes a programming term project.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS6170",
+    "code": "CS 6170",
+    "title": "AI Capstone",
+    "level": "graduate",
+    "description": "Offers students a culminating experience through one or more projects to apply key concepts learned throughout their program in the core and elective courses. Emphasizes exploiting domain knowledge to facilitate interaction between humans and systems; developing intelligent interaction technologies; and critically assessing their social and ethical impacts.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS6180",
+    "code": "CS 6180",
+    "title": "Foundations for Generative AI",
+    "level": "graduate",
+    "description": "Offers students an opportunity to obtain both the theoretical foundation and practical skills to understand, analyze, and apply generative AI techniques effectively. Begins with foundational concepts in AI and machine learning; progresses to advanced natural language processing, transformer models, and large language models; and concludes with cutting-edge techniques like prompt engineering, domain-specific adaptations, and retrieval-augmented generation.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS6200",
+    "code": "CS 6200",
+    "title": "Information Retrieval",
+    "level": "graduate",
+    "description": "Provides an introduction to information retrieval systems and different approaches to information retrieval. Topics covered include evaluation of information retrieval systems; retrieval, language, and indexing models; file organization; compression; relevance feedback; clustering; distributed retrieval and metasearch; probabilistic approaches to information retrieval; Web retrieval; filtering, collaborative filtering, and recommendation systems; cross-language IR; multimedia IR; and machine learning for information retrieval.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS6220",
+    "code": "CS 6220",
+    "title": "Data Mining Techniques",
+    "level": "graduate",
+    "description": "Covers various aspects of data mining, including classification, prediction, ensemble methods, association rules, sequence mining, and cluster analysis. The class project involves hands-on practice of mining useful knowledge from a large data set.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS6240",
+    "code": "CS 6240",
+    "title": "Large-Scale Parallel Data Processing",
+    "level": "graduate",
+    "description": "Covers big-data analysis techniques that scale out with increasing number of compute nodes, e.g., for cloud computing. Emphasizes approaches for problem and data partitioning that distribute work effectively, while keeping total cost for computation and data transfer low. Studies and analyzes deterministic and random algorithms from a variety of domains, including graphs, data mining, linear algebra, and information retrieval in terms of their cost, scalability, and robustness against skew. Course work emphasizes hands-on programming experience with modern state-of-the-art big-data processing technology. Students who do not meet course prerequisites may seek permission of instructor.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS6390",
+    "code": "CS 6390",
+    "title": "Human-Centered Computing Capstone",
+    "level": "graduate",
+    "description": "Offers students a culminating experience to demonstrate proficiency in key concepts learned throughout their program in the core and concentration courses. Designed to foster interdisciplinary collaboration, reinforce concepts in ethics and basic concepts in user research, and focus on delivering outcomes that have the potential to be demonstrated or presented at HCI venues.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS6410",
+    "code": "CS 6410",
+    "title": "Compilers",
+    "level": "graduate",
+    "description": "Expects each student to write a small compiler. Topics include parser generation, abstract syntax trees, symbol tables, type checking, generation of intermediate code, simple code improvement, register allocation, run-time structures, and code generation.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS6510",
+    "code": "CS 6510",
+    "title": "Advanced Software Development",
+    "level": "graduate",
+    "description": "Designed to integrate academic concepts and practical experience of software design by having students work as part of a programming team, with an option to lead a subteam. Offers students an opportunity to study, in-depth, some aspects of the development process. The goal is to have students participate in a large-scale project, taking time to reflect and analyze the work and the process, rather than concentrating exclusively on the final product. Students who do not meet course prerequisites may seek permission of instructor.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS6620",
+    "code": "CS 6620",
+    "title": "Fundamentals of Cloud Computing",
+    "level": "graduate",
+    "description": "Covers fundamentals of cloud computing, including virtualization and containers, distributed file systems and object stores, infrastructure as a service platforms, open source cloud platforms, key big data platforms, and topics in data center scale systems. Combines classroom material delivered via lectures, readings from literature, student presentations, and a semester-long software project.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS6640",
+    "code": "CS 6640",
+    "title": "Operating Systems Implementation",
+    "level": "graduate",
+    "description": "Introduces concepts of OS kernels. Discusses the design and implementation of today's OS kernel components, such as process abstraction, virtual memory module, and file systems. Offers students an opportunity to obtain hands-on experience in building these components step-by-step through a series of assignments on a state-of-the-art hardware platform and to implement their own OS kernels that can run on bare-metal machines.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS6650",
+    "code": "CS 6650",
+    "title": "Building Scalable Distributed Systems",
+    "level": "graduate",
+    "description": "Covers the essential elements of distributed, concurrent systems and builds upon that knowledge with engineering principles and practical experience with state-of-the-art technologies and methods for building scalable systems. Scalability is an essential quality of internet-facing systems and requires specialized skills and knowledge to build systems that scale at low cost.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS6760",
+    "code": "CS 6760",
+    "title": "Privacy, Security, and Usability",
+    "level": "graduate",
+    "description": "Challenges conventional wisdom and encourages students to discover ways that security, privacy, and usability can be made synergistic in system design. Usability and security are widely seen as two antagonistic design goals for complex computer systems. Topics include computer forensics, network forensics, user interface design, backups, logging, economic factors affecting adoption of security technology, trust management, and related public policy. Uses case studies such as PGP, S/MIME, and SSL. Introduces basic cryptography and hash function as it is needed. Course work includes analysis of papers, problem sets, and a substantial term project.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7140",
+    "code": "CS 7140",
+    "title": "Advanced Machine Learning",
+    "level": "graduate",
+    "description": "Covers topics in advanced machine learning. Presents materials in the current machine learning literature. Focuses on graphical models, latent variable models, Bayesian inference, and nonparametric Bayesian methods. Seeks to prepare students to do research in machine learning. Expects students to read conference and journal articles, present these articles, and write an individual research paper. CS 7140 and EECE 7397 are cross-listed.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7150",
+    "code": "CS 7150",
+    "title": "Deep Learning",
+    "level": "graduate",
+    "description": "Introduces deep learning, including the statistical learning framework, empirical risk minimization, loss function selection, fully connected layers, convolutional layers, pooling layers, batch normalization, multilayer perceptrons, convolutional neural networks, autoencoders, U-nets, residual networks, gradient descent, stochastic gradient descent, backpropagation, autograd, visualization of neural network features, robustness and adversarial examples, interpretability, continual learning, and applications in computer vision and natural language processing. Assumes students already have a basic knowledge of machine learning, optimization, linear algebra, and statistics.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7200",
+    "code": "CS 7200",
+    "title": "Statistical Methods for Computer Science",
+    "level": "graduate",
+    "description": "Introduces concepts in applied statistics. Covers frequentist and Bayesian characterization of uncertainty for continuous and categorical data, principles of experimental design, and methods of causal inference. Discusses the methodological foundations, as well as issues of practical implementation and use.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7240",
+    "code": "CS 7240",
+    "title": "Principles of Scalable Data Management: Theory, Algorithms, and Database Systems",
+    "level": "graduate",
+    "description": "Covers the algorithms, core principles, and foundational concepts for managing data at scale. Topics include data models, query languages, query execution and optimization, complexity of query execution and query resilience, data stream processing, parallel data processing, transactions, linear vs. relational algebra, factorizations, and uncertainty in logic. Requires standard CS knowledge of algorithms and hardness (e.g., a typical undergraduate class based on a standard algorithms textbook such as Ericson; Cormen, Leiserson, Rivest,and Stein; or Dasgupta, Papadimitriou, and Vazirani). Offers students an opportunity to gain hands-on experience through smaller assignments and a project. The project is flexible to allow students to explore scalable data management and analysis aspects related to their PhD research.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7250",
+    "code": "CS 7250",
+    "title": "Information Visualization: Theory and Applications",
+    "level": "graduate",
+    "description": "Covers foundational as well as contemporary topics of interest in data visualization to enable the effective representation of data across disciplines, including examples drawn from computer science, physical sciences, biomedical sciences, humanities, and economics. Topics include data visualization theory and methodology, visualization design and evaluation, visual perception and cognition, interaction principles, and data encoding and representation techniques. Students who do not meet course restrictions may seek permission of instructor.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7260",
+    "code": "CS 7260",
+    "title": "Visualization for Network Science",
+    "level": "graduate",
+    "description": "Covers the principles of information visualization in the specific context of network science. Introduces visual encoding of data and our understanding of human vision and perception; interaction principles including filtering, pivoting, aggregation; and both quantitative and human subjects evaluation techniques. Covers visualization techniques for several network types, including multivariate networks with attributes for entities and relationships, evolving and dynamic networks that change over time, heterogeneous networks with multiple types of entities, and geospatial networks. Offers students an opportunity to learn about the design of layout algorithms for node-link and matrix visualizations.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7268",
+    "code": "CS 7268",
+    "title": "Verifiable Machine Learning",
+    "level": "graduate",
+    "description": "Introduces verifiable machine learning, focusing on the limitations of current learning-based methods regarding safety and robustness. Explores adversarial robustness, uncertainty quantification, safety verification, reachability analysis, and safe/robust reinforcement learning. Examines neural network relaxations and their applications in robotics, control, image classification, medical diagnosis, and language modeling.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7332",
+    "code": "CS 7332",
+    "title": "Machine Learning with Graphs",
+    "level": "graduate",
+    "description": "Covers a number of advanced topics in machine learning and data mining on graphs, including vertex classification, graph clustering, link prediction and analysis, graph distance functions, graph embedding and representation learning, deep learning for graphs, anomaly detection, graph summarization, network inference, adversarial learning on networks, and notions of fairness in social networks. Seeks to familiarize students with state-of-the-art descriptive and predictive algorithms on graphs. Requires a foundational understanding of calculus and linear algebra, probability, machine learning or data mining, algorithms, and programming skills.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7340",
+    "code": "CS 7340",
+    "title": "Theory and Methods in Human Computer Interaction",
+    "level": "graduate",
+    "description": "Covers the foundations of human abilities, computational artifacts, design, and evaluation. Human computer interaction concerns the design and evaluation of software based on a deep understanding of how humans interact with computers, devices, and sensors. The field merges theories from psychology and computer science, using methods from AI and design. Introduces cognitive, perceptual, and affective theories and theories of individual differences that allow us to design and develop better computer software and systems. Also covers research methods for designing and evaluating computer software systems. Topics discussed in the context of next-generation interaction modalities include sensors, haptics, wearables, and performative interfaces. Students who do not meet course restrictions may seek permission of instructor.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7400",
+    "code": "CS 7400",
+    "title": "Intensive Principles of Programming Languages",
+    "level": "graduate",
+    "description": "Studies the basic components of programming languages, specification of syntax and semantics, and description and implementation of programming language features. Discusses examples from a variety of languages.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7610",
+    "code": "CS 7610",
+    "title": "Foundations of Distributed Systems",
+    "level": "graduate",
+    "description": "Covers foundational concepts in the design and implementation of efficient and reliable distributed computing systems. Covers internet communication protocols, fault-tolerant computing, synchronization protocols, synchronous and asynchronous computing, dynamic group communication systems, load balancing, Byzantine models, distributed hash tables, distributed file systems, and application of foundational concepts to modern distributed systems in the field. Requires knowledge of operating systems; e.g., an undergraduate course in Systems and Networks, Computer Systems, or Networks and Distributed systems.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7800",
+    "code": "CS 7800",
+    "title": "Advanced Algorithms",
+    "level": "graduate",
+    "description": "Presents advanced mathematical techniques for designing and analyzing computer algorithms. Reviews some of the material covered in CS 5800 and then covers advanced topics. Emphasizes theoretical underpinnings of techniques used to solve problems arising in diverse domains. Topics include asymptotic analysis, advanced data structures, dynamic programming, greedy algorithms and matroid theory, amortized analysis, randomization, string matching, algebraic algorithms, and approximation algorithms. Introduces Turing machines, P and NP classes, polynomial-time reducibility, and NP completeness.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7805",
+    "code": "CS 7805",
+    "title": "Complexity Theory",
+    "level": "graduate",
+    "description": "Covers core topics in computational complexity, including NP-completeness, time and space complexity, polynomial hierarchy, circuit complexity, probabilistic computation, interactive proofs, and hardness of approximation. Moves to more advanced topics that may include lower bounds, pseudorandomness, cryptography, and communication complexity.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7810",
+    "code": "CS 7810",
+    "title": "Foundations of Cryptography",
+    "level": "graduate",
+    "description": "Offers students at the PhD level an accelerated introduction to cryptography and quickly progresses to advanced topics that are at the forefront of current research. Cryptography is the science of protecting information against adversarial eavesdropping and tampering. Examines what kind of security properties can be achieved by relying solely on probability and information theory, without restricting the adversary\u2019s computational power. Studies the complexity-theoretic basis of modern cryptography and the connection between computational hardness and pseudo-randomness. Explores, as the main component of the course, how to take a few well-studied problems in number theory and algebra and use them to build powerful cryptosystems with advanced functionality and security properties. Requires prior completion of an undergraduate course in the theory of computation.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7840",
+    "code": "CS 7840",
+    "title": "Foundations and Applications of Information Theory",
+    "level": "graduate",
+    "description": "Studies information theory and selected applications for data management, machine learning, and information retrieval. Information theory examines the transmission, processing, extraction, and utilization of information. Topics include entropy; mutual information; cross-entropy; data processing theorem; information inequalities; Cox's theorem; maximum entropy solutions; and applications such as data normalization, decision trees, maximum likelihood, logistic regression, and VC dimensions. Requires prior study of standard computer science algorithms. Offers hands-on experience through a flexible project, allowing students to explore information theory in aspects related to their PhD research.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CS7930",
+    "code": "CS 7930",
+    "title": "Effective Scientific Writing in Computer Science",
+    "level": "graduate",
+    "description": "Introduces the principles and practice of technical communication in computer science and related fields. Emphasizes concepts such as genre, structure, argument, and audience expectations. Focuses on the story of scientific research and how it manifests in written genre like the abstract, research statement, and conference paper, with a portion of the course focused on presentation design and delivery.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cs/"
+  },
+  {
+    "id": "CY2550",
+    "code": "CY 2550",
+    "title": "Foundations of Cybersecurity",
+    "level": "undergraduate",
+    "description": "Presents an overview of basic principles and security concepts related to information systems, including workstation security, system security, and communications security. Discusses legal, ethical, and human factors and professional issues associated with cybersecurity, including the ability to differentiate between laws and ethics. Offers students an opportunity to use a substantial variety of existing software tools to probe both computer systems and networks in order to learn how these systems function, how data moves within these systems, and how these systems might be vulnerable. Covers security methods, controls, procedures, economics of cybercrime, criminal procedure, and forensics.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY3740",
+    "code": "CY 3740",
+    "title": "Systems Security",
+    "level": "undergraduate",
+    "description": "Introduces the fundamental principles of designing and implementing secure programs and systems. Presents and analyzes prevalent classes of attacks against systems. Discusses techniques for identifying the presence of vulnerabilities in system design and implementation, preventing the introduction of or successful completion of attacks, limiting the damage incurred by attacks, and strategies for recovering from system compromises. Offers opportunities for hands-on practice of real-world attack and defense in several domains, including systems administration, the Web, and mobile devices. Presents the ethical considerations of security research and practice.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY4100",
+    "code": "CY 4100",
+    "title": "AI Security and Privacy",
+    "level": "undergraduate",
+    "description": "Studies adversarial attacks on artificial intelligence that impact the security and privacy of these systems. Discusses mitigations against security and privacy vulnerabilities in AI models, and the challenges in making AI trustworthy. Offers an opportunity to read and debate contemporary papers at the forefront of machine learning and cybersecurity. Students develop and implement a semester-long project.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY4170",
+    "code": "CY 4170",
+    "title": "The Law, Ethics, and Policy of Data and Digital Technologies",
+    "level": "undergraduate",
+    "description": "Describes the legal and ethical issues associated with collection, use, disclosure, and protection of digital information. Emphasizes legal infrastructure relating to privacy, data ethics, data security, hacking, automation, and intellectual property. Articulates the basic set of rules and rights that are relevant to data practices and protection, evaluates how these rules apply in context, and critically analyzes their efficacy and social impact.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY4740",
+    "code": "CY 4740",
+    "title": "Network Security",
+    "level": "undergraduate",
+    "description": "Studies topics related to Internet architecture and cryptographic schemes in the context of security. Provides advanced coverage of the major Internet protocols including IP and DNS. Examines denial of service, viruses, and worms, and discusses techniques for protection. Covers cryptographic paradigms and algorithms such as RSA and Diffie-Hellman in sufficient mathematical detail. The advanced topics address the design and implementation of authentication protocols and existing standardized security protocols. Explores the security of commonly used applications like the Web and e-mail.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY4760",
+    "code": "CY 4760",
+    "title": "Security of Wireless and Mobile Systems",
+    "level": "undergraduate",
+    "description": "Presents the foundations to understand security and privacy threats as well as defenses in wireless and mobile systems, especially in the era of softwarization of wireless networks. Studies the proliferation of wireless systems within a wide variety of contexts such as telephony, navigation, sensor networks, and critical infrastructures. Examines the security challenges inherent in the broadcast nature of wireless technologies and the increased availability of software-defined radios. Offers students an opportunity to obtain experience in describing and classifying security goals and attacks in modern wireless networks, to identify the unique security implications of these effects, and how to mitigate security issues associated with them.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY4770",
+    "code": "CY 4770",
+    "title": "Foundations of Cryptography",
+    "level": "undergraduate",
+    "description": "Studies the design of cryptographic schemes that enable secure communication and computation. Emphasizes cryptography as a mathematically rigorous discipline with precise definitions, theorems, and proofs and highlights deep connections to information theory, computational complexity, and number theory. Topics include pseudorandomness; symmetric-key cryptosystems and block ciphers such as AES; hash functions; public-key cryptosystems, including ones based on factoring and discrete logarithms; signature schemes; secure multiparty computation and applications such as auctions and voting; and zero-knowledge proofs.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY4775",
+    "code": "CY 4775",
+    "title": "Applied Cryptography",
+    "level": "undergraduate",
+    "description": "Provides an introduction to cryptography and its safe and efficient use in practical settings. Covers the fundamental principles of provable security properties of cryptographic primitives and the models used for reasoning about security. Provides in-depth coverage of important cryptographic primitives such as encryption, message authentication codes, hash functions, random number generation, and digital signatures. Balances proofs of security with hands-on development using established software libraries, enabling students to parameterize and use cryptographic primitives for computational and communication efficiency while retaining security guarantees.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY4930",
+    "code": "CY 4930",
+    "title": "Cybersecurity Capstone",
+    "level": "undergraduate",
+    "description": "Provides the culmination of the learned principles and methodologies for identifying and addressing cybersecurity issues in organizations. Offers students an opportunity to work in small groups to identify and scope a current cybersecurity problem/challenge. Requires students to submit a written proposal about the project, complete with motivation, literature research, and reasons for the study; create a work plan to develop a solution to include the development and identification of the data necessary to properly solve the problem/challenge; and create a final report.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY4973",
+    "code": "CY 4973",
+    "title": "Topics in Cybersecurity",
+    "level": "undergraduate",
+    "description": "Offers a lecture course in cybersecurity on a topic not regularly taught in a formal course. Topics may vary from offering to offering. May be repeated up to three times.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY5001",
+    "code": "CY 5001",
+    "title": "Cybersecurity: Technologies, Threats, and Defenses",
+    "level": "graduate",
+    "description": "Seeks to provide a systematic understanding of cyberspace technology and applications deployed in the global digital infrastructure. Covers topics in computer networks, server architectures, operating systems, and scripting. All the techniques and tools included in the course are oriented to serve as instruments of security administrators and cybersecurity professionals. Uses practical hands-on labs running on virtual machines and containers hosted in the cloud computing environment to train students. For that reason, a practical overview of virtualization technologies, containerization, and cloud computing models is provided.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY5003",
+    "code": "CY 5003",
+    "title": "Foundations of Software Security",
+    "level": "graduate",
+    "description": "Provides an overview of various software security threats and some of the most effective countermeasures used to thwart both well-known and newly emerging software security threats. Introduces best practices and tools available to help minimize common software security attacks, recognizing that it is impossible to accomplish \u201cperfect security\u201d in software. Also studies secure coding concepts, tools, and practices in a high-level programming language.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY5010",
+    "code": "CY 5010",
+    "title": "Cybersecurity Principles and Practices",
+    "level": "graduate",
+    "description": "Introduces information security via concepts of confidentiality, integrity, and availability. Discusses ethical, legal, and privacy ramifications while reviewing various laws, such as the Patriot Act, the Gramm-Leach-Bliley Act, and the General Data Protection Regulation. Covers security methods, controls, procedures, economics of cybercrime, criminal procedure, and forensics.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY5065",
+    "code": "CY 5065",
+    "title": "Cloud Security Practices",
+    "level": "graduate",
+    "description": "Introduces the fundamentals of cloud computing. Examines the strategies to implement security controls, perform risk assessments, and handle incident detection and response. Emphasizes maintenance of a business-minded security life cycle for cloud-based environments. Offers students an opportunity to obtain an understanding of various security challenges, threat models, and data privacy issues in regard to compliance and legal implications.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY5120",
+    "code": "CY 5120",
+    "title": "Applied Cryptography",
+    "level": "graduate",
+    "description": "Surveys the principles and the practices of cryptography. Overviews the core cryptographic algorithms: symmetric encryption schemes (e.g., DES and AES); public key cryptosystems (e.g., RSA and discrete logarithm); and hash functions (e.g., the SHA family). Discusses core information assurance building blocks, such as authentication, digital signatures, key management, and digital certificates. Finally, applies these concepts to important security architectures, including the IP network stack (e.g., IPsec and SSL/TLS), the cellular system, and broadcast media.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY5130",
+    "code": "CY 5130",
+    "title": "Computer System Security",
+    "level": "graduate",
+    "description": "Offers a practical overview of enterprise computer security, operating systems security, and related topics. Applies concepts such as authentication, access control, integrity, and audit to the modern operating system. Discusses and demonstrates system, process, memory, and file system-level defenses\u2014and the attacks against them. Also discusses topics in data security and virtualization. Uses hands-on labs to reinforce skills and provide practical experience.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY5150",
+    "code": "CY 5150",
+    "title": "Network Security Practices",
+    "level": "graduate",
+    "description": "Explores issues involved in the security of computer networks. Topics include firewalls, viruses, virtual private networks, Internet security, and wireless security. Includes case studies and laboratory exercises.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY5200",
+    "code": "CY 5200",
+    "title": "Security Risk Management and Assessment",
+    "level": "graduate",
+    "description": "Creates the opportunity for competency in the development of information security policies and plans including controls for physical, software, and networks. Discusses different malicious attacks, such as viruses and Trojan horses, detection strategies, countermeasures, damage assessment, and control. Covers information system risk analysis and management, audits, and log files. Uses case studies, site visits, and works with commercial products.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY5210",
+    "code": "CY 5210",
+    "title": "Information System Forensics",
+    "level": "graduate",
+    "description": "Designed to allow students to explore the techniques used in computer forensic examinations. Examines computer hardware, physical and logical disk structure, and computer forensic techniques. Conducts hands-on experiences on DOS, Windows operating systems, Macintosh, Novell, and Unix/Linux platforms. Builds on basic computer skills and affords hands-on experience with the tools and techniques to investigate, seize, and analyze computer-based evidence using a variety of specialized forensic software in an IBM-PC environment.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY5240",
+    "code": "CY 5240",
+    "title": "Cyberlaw: Privacy, Ethics, and Digital Rights",
+    "level": "graduate",
+    "description": "Describes the legal and ethical issues associated with information security including access, use, and dissemination. Emphasizes legal infrastructure relating to information assurance, such as the Digital Millenium Copyright Act and Telecommunications Decency Act, and emerging technologies for management of digital rights. Examines the role of information security in various domains such as healthcare, scientific research, and personal communications such as email. Examines criminal activities such as computer fraud and abuse, desktop forgery, embezzlement, child pornography, computer trespass, and computer piracy.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY5250",
+    "code": "CY 5250",
+    "title": "Decision Making for Critical Infrastructure",
+    "level": "graduate",
+    "description": "Focuses on the art and science of security program management leadership in the context of critical infrastructure protection programs. Includes selected readings, review of decision-making models in crisis, lectures and insights from accomplished leaders in infrastructure protection, and examination of the students\u2019 own unique background and experiences. Trains students on the interaction of vulnerabilities, threats, and countermeasures and how to apply this knowledge to the protection of critical infrastructure using research and analysis of national and global strategies, historical and current legislation, and policies. Also seeks to give students a working knowledge of federal, state, and private-sector critical infrastructure protection resources and programs.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY5770",
+    "code": "CY 5770",
+    "title": "Software Vulnerabilities and Security",
+    "level": "graduate",
+    "description": "Seeks to help students to become aware of systems security issues and to gain a basic understanding of security. Presents the principal software and applications used in the Internet, discussing in detail the related vulnerabilities and how they are exploited. Also discusses programming vulnerabilities and how they are exploited. Examines protection and detection techniques. Includes a number of practical lab assignments as well as a discussion of current research in the field.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY6120",
+    "code": "CY 6120",
+    "title": "Software Security Practices",
+    "level": "graduate",
+    "description": "Explores the fundamentals of software security issues from a practical perspective. Takes a deeper dive into the low-level mechanisms used in a variety of most prevalent software security issues and discusses some of the industry best practices needed to address the issues. Offers students an opportunity to learn both an attacker\u2019s and defender\u2019s perspectives when it comes to software security issue exploitation, detection, and mitigation. Incorporates a number of practical C and assembly coding and lab assignments. Includes an overview of some of the state-of-the-art software security issue exploitation and mitigation techniques used in the field.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY6740",
+    "code": "CY 6740",
+    "title": "Network Security",
+    "level": "graduate",
+    "description": "Studies the theory and practice of computer security, focusing on the security aspects of multiuser systems and the Internet. Introduces cryptographic tools, such as encryption, key exchange, hashing, and digital signatures in terms of their applicability to maintaining network security. Discusses security protocols for mobile networks. Topics include firewalls, viruses, Trojan horses, password security, biometrics, VPNs, and Internet protocols such as SSL, IPSec, PGP, SNMP, and others.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY6760",
+    "code": "CY 6760",
+    "title": "Wireless and Mobile Systems Security",
+    "level": "graduate",
+    "description": "Focuses on security and privacy of mobile and wireless systems. Provides the foundations to understand the security and privacy threats and defenses in wireless and mobile systems, especially in an era where wireless network functions are implemented in software instead of traditional hardware-based solutions. Covers topics on availability/integrity issues in wireless networks, Wi-Fi and cellular network security, broadcast authentication techniques, jamming and antijamming techniques, etc. Emphasizes hands-on practical exercises to strengthen the understanding of concepts covered during the lectures. Reviews the state of the art in wireless security research through readings. Offers students an opportunity to execute a semester-long project in the broad area of wireless security.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY7900",
+    "code": "CY 7900",
+    "title": "Capstone Project",
+    "level": "graduate",
+    "description": "Draws together candidates from diverse backgrounds (technical, legal, and/or law enforcement) in a collaborative activity to address one or more security issues from an integrated perspective. Requires a project proposal, generally industrially oriented, to be submitted and accepted prior to the semester in which the project is to be undertaken.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "CY7995",
+    "code": "CY 7995",
+    "title": "Project",
+    "level": "graduate",
+    "description": "Offers students an opportunity to participate in a direct cybersecurity project under the supervision of a faculty member. May be repeated once for a total of 8 credits.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/cy/"
+  },
+  {
+    "id": "DS1300",
+    "code": "DS 1300",
+    "title": "Knowledge in a Digital World",
+    "level": "undergraduate",
+    "description": "Examines the impact that information technologies (such as the internet, search engines, blogs, wikis, and smartphones); information processing techniques (such as big data analysis, machine learning, crowdsourcing, and cryptography); and information policies (such as privacy norms and speech restrictions) have on what we know and how much we know, as individuals and as a society. The digital world can enhance our ability to acquire knowledge by providing us with fast and cheap access to huge amounts of information. However, it can also undermine our cognitive abilities and provide us with inaccurate or misleading information. Studies normative frameworks from epistemology and ethics (such as epistemic value theory, the extended mind hypothesis, and moral rights) to evaluate these technologies and policies.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  },
+  {
+    "id": "DS3000",
+    "code": "DS 3000",
+    "title": "Mathematical Foundations of Artificial Intelligence",
+    "level": "undergraduate",
+    "description": "Introduces methods and concepts from linear algebra and probability that form a basis for modern artificial intelligence. Emphasizes mathematical foundations with written work and computational aspects using programming assignments. Students work with tensors and may be tasked with implementing from scratch algorithms central to numerical linear algebra, introductory machine learning, and artificial intelligence.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  },
+  {
+    "id": "DS3050",
+    "code": "DS 3050",
+    "title": "Information and Uncertainty",
+    "level": "undergraduate",
+    "description": "Introduces the foundations of probabilistic inference, information theory, and their uses for drawing conclusions from noisy data. Applications include diagnosing diseases with inconclusive medical tests, locating autonomous vehicles when sensors are imperfect, and how best to make inferences with incomplete or partial information. Central topics include distinguishing deductive and probabilistic inference, philosophical interpretations of probability, fundamental justifications for the rules of probability, and key concepts of information theory. Introduces analytic and mathematical methods of analysis in these cases and contemporary computational (i.e., programming) techniques for implementing and applying theories of information and probabilistic inference.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  },
+  {
+    "id": "DS3500",
+    "code": "DS 3500",
+    "title": "Advanced Programming with Data",
+    "level": "undergraduate",
+    "description": "Presents a deep dive into the design and implementation of enterprise-grade software systems with an emphasis on software architectures for more complex data-driven applications. Covers extensible architectures that support testing, data provenance, reuse, maintainability, scalability, and robustness. Uses software APIs and libraries for wide-scale adoption and ease of use. Offers students an opportunity to design, implement, and test complex, data-centric pipelines using large, real-world datasets. Explores the features, capabilities, and underlying design of popular data analysis and visualization frameworks.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  },
+  {
+    "id": "DS4200",
+    "code": "DS 4200",
+    "title": "Information Presentation and Visualization",
+    "level": "undergraduate",
+    "description": "Introduces foundational principles, methods, and techniques of visualization to enable creation of effective information representations suitable for exploration and discovery. Covers the design and evaluation process of visualization creation, visual representations of data, relevant principles of human vision and perception, and basic interactivity principles. Studies data types and a wide range of visual data encodings and representations. Draws examples from physics, biology, health science, social science, geography, business, and economics. Emphasizes good programming practices for both static and interactive visualizations. Creates visualizations in Excel and Tableau as well as R, Python, and open web-based authoring libraries. Requires programming in Python, JavaScript, HTML, and CSS. Requires extensive writing including documentation, explanations, and discussions of the findings from the data analyses and the visualizations.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  },
+  {
+    "id": "DS4300",
+    "code": "DS 4300",
+    "title": "Large-Scale Information Storage and Retrieval",
+    "level": "undergraduate",
+    "description": "Introduces data and information storage approaches for structured and unstructured data. Covers how to build large-scale information storage structures using distributed storage facilities. Explores data quality assurance, storage reliability, and challenges of working with very large data volumes. Studies how to model multidimensional data. Implements distributed databases. Considers multitier storage design, storage area networks, and distributed data stores. Applies algorithms, including graph traversal, hashing, and sorting, to complex data storage systems. Considers complexity theory and hardness of large-scale data storage and retrieval. Requires use of nonrelational, document, key-column, key-value, and graph databases and programming in R, Python, and C++.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  },
+  {
+    "id": "DS4400",
+    "code": "DS 4400",
+    "title": "Machine Learning",
+    "level": "undergraduate",
+    "description": "Introduces supervised and unsupervised predictions, modeling, and essential machine learning concepts. Uses tools and libraries to analyze datasets, build predictive models, and evaluate the fit of the models. Covers common learning algorithms such as regression; classification (including support vector machines and logistic regression); dimensionality reduction (including principal-component analysis); clustering, gradient descent, regularization techniques, multiclass data, and algorithms; boosting; and decision trees. Studies computational aspects of probability, statistics, and linear algebra that support algorithms, including sampling theory and computational learning. Applies concepts to common problem domains.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  },
+  {
+    "id": "DS4420",
+    "code": "DS 4420",
+    "title": "Advanced Machine Learning",
+    "level": "undergraduate",
+    "description": "Covers advanced supervised and unsupervised machine learning concepts. Focuses on mathematical and computational foundations of learning algorithms. Topics may include kernel methods and models appropriate for structured data, including time-series and other sequences. Covers parameter estimation techniques (including Bayesian learning); generative models; and sampling strategies like Markov Chain Monte Carlo methods. May include mathematical proofs and empirical analysis as methods to assess the validity and performance of algorithms. Applies concepts to common problem domains.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  },
+  {
+    "id": "DS4440",
+    "code": "DS 4440",
+    "title": "Modern Neural Networks",
+    "level": "undergraduate",
+    "description": "Presents a hands-on introduction to modern neural network (deep learning) methods and tools. Covers fundamentals of neural networks, including stochastic gradient descent and backpropagation. Introduces standard and new architectures from simple feedforward networks to generative recurrent and state-of-the-art transformer architectures. Emphasizes using these technologies in practice, via modern toolkits. Reviews applications of these models to various types of data, including images and text.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  },
+  {
+    "id": "DS4535",
+    "code": "DS 4535",
+    "title": "Professional Practicum Capstone",
+    "level": "undergraduate",
+    "description": "Offers students an opportunity to expand skills in real-world machine learning, artificial intelligence, and data science applications and team collaboration within an experiential learning structure. Involves students in industry-specific projects designed to integrate into an industry partner\u2019s intellectual property portfolio. Projects focus on machine learning and artificial intelligence and also include written components that align with the partner\u2019s standards and reference relevant prior work. Students engage in a structured process of milestones and feedback cycles with peers; instructors; and, as appropriate, industry partners to refine project outcomes.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  },
+  {
+    "id": "DS4973",
+    "code": "DS 4973",
+    "title": "Topics in Data Science",
+    "level": "undergraduate",
+    "description": "Offers a lecture course in data science on a topic not regularly taught in a formal course. Topics may vary from offering to offering. May be repeated up to four times.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  },
+  {
+    "id": "DS5010",
+    "code": "DS 5010",
+    "title": "Introduction to Programming for Data Science",
+    "level": "graduate",
+    "description": "Offers an introductory course on fundamentals of programming and data structures. Covers lists, arrays, trees, hash tables, etc.; program design, programming practices, testing, debugging, maintainability, data collection techniques, and data cleaning and preprocessing. Includes a class project, where students use the concepts covered to collect data from the web, clean and preprocess the data, and make it ready for analysis.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  },
+  {
+    "id": "DS5020",
+    "code": "DS 5020",
+    "title": "Introduction to Linear Algebra and Probability for Data Science",
+    "level": "graduate",
+    "description": "Offers an introductory course on the basics of statistics, probability, and linear algebra. Covers random variables, frequency distributions, measures of central tendency, measures of dispersion, moments of a distribution, discrete and continuous probability distributions, chain rule, Bayes\u2019 rule, correlation theory, basic sampling, matrix operations, trace of a matrix, norms, linear independence and ranks, inverse of a matrix, orthogonal matrices, range and null-space of a matrix, the determinant of a matrix, positive semidefinite matrices, eigenvalues, and eigenvectors.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  },
+  {
+    "id": "DS5110",
+    "code": "DS 5110",
+    "title": "Essentials of Data Science",
+    "level": "graduate",
+    "description": "Introduces students to the core tasks in data science, including data collection, storage, tidying, transformation, processing, management, and modeling for the purpose of extracting knowledge from raw observations. Programming is a cross-cutting aspect of the course. Offers students an opportunity to gain experience with data science tasks and tools through short assignments. Includes a term project based on real-world data.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  },
+  {
+    "id": "DS5220",
+    "code": "DS 5220",
+    "title": "Supervised Machine Learning and Learning Theory",
+    "level": "graduate",
+    "description": "Introduces supervised machine learning, which is the study and design of algorithms that enable computers/machines to learn from experience or data, given examples of data with a known outcome of interest. Offers a broad view of models and algorithms for supervised decision making. Discusses the methodological foundations behind the models and the algorithms, as well as issues of practical implementation and use, and techniques for assessing the performance. Includes a term project involving programming and/or work with real-world data sets. Requires proficiency in a programming language such as Python, R, or MATLAB.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  },
+  {
+    "id": "DS5230",
+    "code": "DS 5230",
+    "title": "Unsupervised Machine Learning and Data Mining",
+    "level": "graduate",
+    "description": "Introduces unsupervised machine learning and data mining, which is the process of discovering and summarizing patterns from large amounts of data, without examples of data with a known outcome of interest. Offers a broad view of models and algorithms for unsupervised data exploration. Discusses the methodological foundations behind the models and the algorithms, as well as issues of practical implementation and use, and techniques for assessing the performance. Includes a term project involving programming and/or work with real-life data sets. Requires proficiency in a programming language such as Python, R, or MATLAB.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  },
+  {
+    "id": "DS5500",
+    "code": "DS 5500",
+    "title": "Data Science Capstone",
+    "level": "graduate",
+    "description": "Offers students a capstone opportunity to practice data science skills learned in previous courses and to build a portfolio. Students practice visualization, data wrangling, and machine learning skills by applying them to semester-long term projects on real-world data. Students may either propose their own projects or choose from a selection of industry options. Emphasizes the overall data science process, including identification of the scientific problem, selection of appropriate machine learning methods, and visualization and communication of results. Lectures may include additional topics, including visualization, communication, and data science ethics.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  },
+  {
+    "id": "DS5983",
+    "code": "DS 5983",
+    "title": "Topics in Data Science",
+    "level": "graduate",
+    "description": "Offers special topics in data science based on the interest and expertise of the faculty member conducting the course. May be repeated once.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  },
+  {
+    "id": "DS7995",
+    "code": "DS 7995",
+    "title": "Project",
+    "level": "graduate",
+    "description": "Offers students an opportunity to participate in a direct data science project under the supervision of a faculty member. May be repeated once for a total of 8 credits.",
+    "source_url": "https://catalog.northeastern.edu/course-descriptions/ds/"
+  }
+]

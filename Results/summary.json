@@ -1,0 +1,110 @@
+{
+  "courses": 158,
+  "excluded": 108,
+  "queries": 10,
+  "judgments": 46,
+  "distinct_judged_courses": 28,
+  "departments": {
+    "CS": 112,
+    "CY": 27,
+    "DS": 19
+  },
+  "levels": {
+    "undergraduate": 69,
+    "graduate": 89
+  },
+  "pooled_candidates": 180,
+  "methods": {
+    "BM25_no_stemming": {
+      "P@5": 0.14,
+      "nDCG@5": 0.276398514353799,
+      "Judged@5": 0.18,
+      "query_seconds": 6.939170125406236e-05,
+      "candidate_only_P@5": 0.38,
+      "candidate_only_nDCG@5": 0.6148961302605541
+    },
+    "BM25": {
+      "P@5": 0.18,
+      "nDCG@5": 0.35970917697431093,
+      "Judged@5": 0.22000000000000003,
+      "query_seconds": 3.855400427710265e-05,
+      "candidate_only_P@5": 0.48,
+      "candidate_only_nDCG@5": 0.8072773461525667
+    },
+    "Expansion_0.25": {
+      "P@5": 0.28,
+      "nDCG@5": 0.5551067189287238,
+      "Judged@5": 0.32000000000000006,
+      "query_seconds": 4.9654199392534794e-05,
+      "candidate_only_P@5": 0.5599999999999999,
+      "candidate_only_nDCG@5": 0.8953431527234645
+    },
+    "Expansion_0.50": {
+      "P@5": 0.30000000000000004,
+      "nDCG@5": 0.5771750352824896,
+      "Judged@5": 0.34,
+      "query_seconds": 4.492900625336915e-05,
+      "candidate_only_P@5": 0.5599999999999999,
+      "candidate_only_nDCG@5": 0.8964040216670955
+    }
+  },
+  "rules": [
+    [
+      "web sites",
+      "web development html css javascript"
+    ],
+    [
+      "sql",
+      "relational database database design"
+    ],
+    [
+      "charts",
+      "data visualization visual presentation"
+    ],
+    [
+      "predict labels",
+      "machine learning supervised classification"
+    ],
+    [
+      "patterns in data",
+      "machine learning clustering"
+    ],
+    [
+      "hacking",
+      "cybersecurity vulnerabilities security attacks"
+    ],
+    [
+      "operating systems",
+      "processes memory synchronization concurrency"
+    ],
+    [
+      "internet",
+      "networks protocols routing transport"
+    ],
+    [
+      "phone",
+      "mobile application android ios"
+    ],
+    [
+      "software with a team",
+      "software engineering testing development"
+    ],
+    [
+      "huge datasets",
+      "large scale distributed storage"
+    ],
+    [
+      "multiple computers",
+      "distributed systems databases"
+    ]
+  ],
+  "query_set_role": "development; no independent holdout",
+  "judgment_basis": "46 submitted preliminary grades; new retrieved courses remain unjudged",
+  "python": "3.13.4",
+  "numpy": "2.5.5",
+  "source_hashes": {
+    "cs.html": "8819ede669774833588600084f39e4eb175a8b614bca53122fa49d7116f144b4",
+    "ds.html": "cb1e28ce55f3e7593f18ab86909a212c732b8fb4bca2673ccc0692c745ef9bf3",
+    "cy.html": "256357bee3e170bc59f33e2c72d650c70976985cf5c1729618fd4e2faabb5b6a"
+  }
+}

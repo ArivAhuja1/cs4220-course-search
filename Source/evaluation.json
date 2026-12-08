@@ -1,0 +1,118 @@
+[
+  {
+    "id": "Q01",
+    "query": "I want to learn how to build websites",
+    "narrative": "Build interactive websites. Web development is directly relevant. General software engineering or visualization tools may partially help. Network protocols and operating systems do not address the goal.",
+    "judgments": {
+      "CS4550": 2,
+      "CS4530": 1,
+      "DS4200": 1,
+      "CS4700": 0,
+      "CS3650": 0
+    }
+  },
+  {
+    "id": "Q02",
+    "query": "How do I store app data and write SQL queries",
+    "narrative": "Learn relational databases and SQL for applications. Related application storage may partly help. Natural-language query processing and visualization are outside the main need.",
+    "judgments": {
+      "CS3200": 2,
+      "DS4300": 1,
+      "CS4520": 1,
+      "CS4120": 0,
+      "DS4200": 0
+    }
+  },
+  {
+    "id": "Q03",
+    "query": "I want to make charts that explain a dataset",
+    "narrative": "Communicate data findings through visualizations. Data analysis is related. Graph traversal and graphics rendering are different tasks.",
+    "judgments": {
+      "DS4200": 2,
+      "CS2000": 1,
+      "DS4400": 1,
+      "CS4300": 0,
+      "CS3000": 0
+    }
+  },
+  {
+    "id": "Q04",
+    "query": "Teach me to predict labels and find patterns in data",
+    "narrative": "Learn prediction and pattern discovery. Machine learning is directly relevant. Specialized learning courses partly help. Software design patterns do not meet the intent.",
+    "judgments": {
+      "DS4400": 2,
+      "DS4440": 1,
+      "CS4100": 1,
+      "CS3100": 0,
+      "CY2550": 0
+    }
+  },
+  {
+    "id": "Q05",
+    "query": "I want to understand hacking risks and how to protect systems",
+    "narrative": "Learn technical attacks, vulnerabilities and defenses. Networking provides background. A legal discussion alone does not satisfy the technical goal.",
+    "judgments": {
+      "CY2550": 2,
+      "CY3740": 2,
+      "CS4700": 1,
+      "CY4170": 0
+    }
+  },
+  {
+    "id": "Q06",
+    "query": "How do operating systems manage memory and threads",
+    "narrative": "Understand operating-system mechanisms for memory and concurrency. Language-level threads or distributed coordination only partly cover the goal.",
+    "judgments": {
+      "CS3650": 2,
+      "CS3520": 1,
+      "CS4730": 1,
+      "CS4520": 0
+    }
+  },
+  {
+    "id": "Q07",
+    "query": "How does the internet move data between computers",
+    "narrative": "Understand networking protocols and computer communication. Network security is related. General data representation does not explain transport.",
+    "judgments": {
+      "CS4700": 2,
+      "CS3700": 2,
+      "CY4740": 1,
+      "CS3000": 0
+    }
+  },
+  {
+    "id": "Q08",
+    "query": "I want to build an app for my phone",
+    "narrative": "Learn phone application development and interfaces. General interface design and software engineering partly help. Mobile robotics and wireless security do not teach phone app development.",
+    "judgments": {
+      "CS4520": 2,
+      "CS3484": 1,
+      "CS4530": 1,
+      "CS4610": 0,
+      "CY4760": 0
+    }
+  },
+  {
+    "id": "Q09",
+    "query": "I want experience building and testing software with a team",
+    "narrative": "Learn the collaborative software development process, design and testing. Unrelated classes with team projects do not satisfy the goal.",
+    "judgments": {
+      "CS4530": 2,
+      "CS4500": 2,
+      "CS3100": 1,
+      "CS4150": 0,
+      "DS4400": 0
+    }
+  },
+  {
+    "id": "Q10",
+    "query": "How do I store huge datasets across multiple computers",
+    "narrative": "Learn distributed storage for large datasets. Distributed systems and database foundations partly help. Single-machine data representation does not meet the intent.",
+    "judgments": {
+      "DS4300": 2,
+      "CS4730": 1,
+      "CS3200": 1,
+      "CS3000": 0
+    }
+  }
+]
